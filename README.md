@@ -1,10 +1,9 @@
 # Climate-Forge
-What the Project Does
 
 Climate Forge is a multi-agent, evidence-grounded Question-Answering and benchmarking system built over IPCC AR6 Working Group 1 climate science reports. Instead of relying on a single retrieval-and-prompt call, it coordinates three isolated AI agents—a Researcher, an Analyst, and a Critic—through a shared blackboard with context compaction, persistent memory, and automated telemetry checks.
 
 ## Architecture Diagram
-"C:\Users\mehr4\Desktop\photos\mermaid-diagram.svg"
+<img width="1266" height="1386" alt="image" src="https://github.com/user-attachments/assets/1cb01a64-17ea-4700-bf7f-530b5569c263" />
 
 ## Technologies Used
 ![python](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)
