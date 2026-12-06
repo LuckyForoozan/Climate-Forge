@@ -7,12 +7,15 @@ Climate Forge is a multi-agent, evidence-grounded Question-Answering and benchma
 "C:\Users\mehr4\Desktop\photos\mermaid-diagram.svg"
 
 ## Technologies Used
-
-
-
-
-
-
+![python](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)
+![served with](https://img.shields.io/badge/served_with-Groq-F55036)
+![model](https://img.shields.io/badge/model-openai%2Fgpt--oss--120b-5B3FD1)
+![embeddings](https://img.shields.io/badge/embeddings-all--MiniLM--L6--v2-F7C948)
+![retrieval](https://img.shields.io/badge/retrieval-BM25_%2B_vectors-2E8B57)
+![pdf](https://img.shields.io/badge/pdf-PyMuPDF-0B7285)
+![UI](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![benchmark](https://img.shields.io/badge/benchmark-ClimaQA-1F6FB2)
+![data](https://img.shields.io/badge/data-IPCC_AR6_WG1-3A7D44)
 
 
 ## Results (gpt-oss-120b, K=2)
