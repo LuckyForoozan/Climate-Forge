@@ -1,1 +1,26 @@
 # Climate-Forge
+What the Project Does
+
+Climate Forge is a multi-agent, evidence-grounded Question-Answering and benchmarking system built over IPCC AR6 Working Group 1 climate science reports. Instead of relying on a single retrieval-and-prompt call, it coordinates three isolated AI agents—a Researcher, an Analyst, and a Critic—through a shared blackboard with context compaction, persistent memory, and automated telemetry checks.
+
+## Architecture Diagram
+"C:\Users\mehr4\Desktop\photos\mermaid-diagram.svg"
+
+## Technologies Used
+
+
+
+
+
+
+
+
+## Results (gpt-oss-120b, K=2)
+
+| Benchmark | Baseline acc. | Climate Forge acc. | Baseline tokens | Climate Forge tokens |
+|---|---|---|---|---|
+| Core (12 tasks) | 0.33 | 0.42 | 678 | 2517 |
+| ClimaQA (50 questions) | 0.46 | 0.86 | 604 | 2915 |
+
+Core has only 12 tasks, so its difference is not conclusive. Climate Forge uses about 4-5x more tokens, and retrieval with K=2 can miss multi-document facts.
+
