@@ -1,0 +1,471 @@
+[
+  {
+    "t": 1796543874.8893826,
+    "task_id": "core_0",
+    "text": "Compare the likely range of global mean sea-level rise by 2100 (relative to 1995-2014) under SSP1-2.6, SSP2-4.5, and SSP5-8.5 in IPCC AR6.",
+    "answer": "**IPCC\u202fAR6 (WG\u2011I, Chapter\u202f9) \u2013 \u201cLikely\u201d (\u2248\u202f17th\u202f\u2013\u202f83rd\u202fpercentile) global\u2011mean sea\u2011level (GMSL) rise for 2100 relative to the 1995\u20112014 baseline**\n\n| SSP pathway | Likely range of GMSL rise by\u202f2100* | Median of the range (for reference) |\n|-------------|-----------------------------------|--------------------------------------|\n| **SSP1\u20112.6** (low\u2011emissions) | **\u2248\u202f0.28\u202f\u2013\u202f0.55\u202fm** | ~0.44\u202fm |\n| **SSP2\u20114.5** (intermediate emissions) | **\u2248\u202f0.44\u202f\u2013\u202f0.76\u202fm** | ~0.60\u202fm |\n| **SSP5\u20118.5** (high\u2011emissions) | **\u2248\u202f0.63\u202f\u2013\u202f1.01\u202fm** | ~0.80\u202fm |\n\n\\*All values are expressed as metres of sea\u2011level rise relative to the 1995\u20112014 mean. The ranges correspond to the \u201clikely\u201d interval (17th\u201183rd percentile) that the IPCC assigns medium confidence to (see Fig.\u202f9.27 and Fig.\u202f9.25 in WG\u2011I Chapter\u202f9).\n\n### How the numbers are obtained\n* **Figure\u202f9.27** (p.\u202f93 of the PDF) plots the projected GMSL change for each SSP and shades the medium\u2011confidence \u201clikely\u201d band. Reading the vertical axis at the year\u202f2100 gives the approximate limits shown above.\n* **Figure\u202f9.25** (p.\u202f86) presents the same \u201clikely\u201d (17th\u201183rd percentile) ranges for 2100 in a bar\u2011chart format; the bar extents match the values quoted.\n\n### Interpretation\n* **SSP1\u20112.6** \u2013 With strong mitigation, the AR6 \u201clikely\u201d sea\u2011level rise stays below about **0.55\u202fm** by the end of the century.\n* **SSP2\u20114.5** \u2013 A middle\u2011of\u2011the\u2011road emissions pathway yields a \u201clikely\u201d rise of roughly **0.5\u20130.8\u202fm**.\n* **SSP5\u20118.5** \u2013 Under a high\u2011emissions trajectory, the \u201clikely\u201d rise can exceed **1\u202fm** (up to about **1.0\u202fm**) by 2100.\n\nThese ranges are the central, medium\u2011confidence estimates used throughout the AR6 assessment; they do not include the broader low\u2011confidence tails (5th\u201195th percentiles) that would extend the upper bounds further, especially for SSP5\u20118.5 where ice\u2011cliff instability and expert\u2011judgement scenarios are considered.",
+    "correct": null
+  },
+  {
+    "t": 1796543903.8693554,
+    "task_id": "core_1",
+    "text": "What is the best estimate and likely range of global surface temperature increase in 2081-2100 (relative to 1850-1900) under SSP1-2.6, SSP2-4.5, and SSP5-8.5?",
+    "answer": "**Projected global\u2011surface\u2011temperature increase for the period 2081\u20112100 (relative to the 1850\u20111900 baseline)**  \n\n| Emissions scenario | Best\u2011estimate increase (\u00b0C) | Very\u2011likely range (\u00b0C) |\n|--------------------|----------------------------|------------------------|\n| **SSP1\u20112.6** (low\u2011mid emissions) | **1.8\u202f\u00b0C** | **1.3\u202f\u00b0C\u202f\u2013\u202f2.4\u202f\u00b0C** |\n| **SSP2\u20114.5** (intermediate emissions) | **2.7\u202f\u00b0C** | **2.1\u202f\u00b0C\u202f\u2013\u202f3.5\u202f\u00b0C** |\n| **SSP5\u20118.5** (high emissions) | **4.4\u202f\u00b0C** | **3.3\u202f\u00b0C\u202f\u2013\u202f5.7\u202f\u00b0C** |\n\n*Source:* IPCC\u202fAR6, Working Group\u202fI, Summary for Policymakers, Table\u202fSPM.1 (page\u202f18). The \u201cvery\u2011likely\u201d range corresponds to the IPCC\u2019s 90\u202f% confidence interval.",
+    "correct": null
+  },
+  {
+    "t": 1796543917.9010718,
+    "task_id": "core_2",
+    "text": "How much warming had occurred in 2011-2020 relative to 1850-1900, and what were the atmospheric CO2 concentrations in 2019?",
+    "answer": "**Warming in the most recent decade (2011\u20112020)**  \n- The global\u2011average surface temperature during the 2011\u20112020 decade was **about 0.2\u202f\u00b0C to 1\u202f\u00b0C warmer than the 1850\u20111900 pre\u2011industrial baseline**\u3010IPCC_AR6_WG1_SPM.pdf, p.12\u3011.\n\n**Atmospheric CO\u2082 in 2019**  \n- In 2019 the atmospheric CO\u2082 concentration was **higher than at any time in at least the past 2\u202fmillion years**\u3010IPCC_AR6_WG1_SPM.pdf, p.12\u3011. (The IPCC statement emphasizes the unprecedented magnitude of the 2019 CO\u2082 level, though a specific ppm value is not given in the cited passage.)",
+    "correct": null
+  },
+  {
+    "t": 1796543936.0249665,
+    "task_id": "core_3",
+    "text": "What are the best estimate and likely range of equilibrium climate sensitivity (ECS) in AR6?",
+    "answer": "**Answer**\n\n| Quantity | Value reported in AR\u202f6 (WG\u202fI, Chapter\u202f7) | How it is obtained |\n|----------|------------------------------------------|--------------------|\n| **Best\u2011estimate equilibrium climate sensitivity (ECS)** | **\u2248\u202f2.8\u202f\u00b0C** (rounded to 2.8\u202f\u00b0C) | The assessment adopts a best\u2011estimate climate\u2011feedback parameter of **\u20131.3\u202fW\u202fm\u207b\u00b2\u202f\u00b0C\u207b\u00b9**. Using the canonical CO\u2082\u2011doubling forcing of \u2248\u202f3.7\u202fW\u202fm\u207b\u00b2, ECS = 3.7\u202f\u00f7\u202f1.3\u202f\u2248\u202f2.8\u202f\u00b0C\u3010source: IPCC_AR6_WG1_Chapter7.pdf, p.\u202f84\u3011. |\n| **Likely (very\u2011likely) range of ECS** | **\u2248\u202f2\u202f\u00b0C\u202f\u2013\u202f4.5\u202f\u00b0C** | The report states that the \u201cvery\u2011likely\u201d interval (i.e., the range in which the authors have at least 90\u202f% confidence) extends up to about **4.5\u202f\u00b0C**, with medium confidence in the upper end. The lower bound of the very\u2011likely interval is close to 2\u202f\u00b0C, giving a likely range of roughly **2\u202f\u00b0C to 4.5\u202f\u00b0C**\u3010source: IPCC_AR6_WG1_Chapter7.pdf, p.\u202f84\u3011. |\n\n### Reasoning step\u2011by\u2011step\n\n1. **Identify the feedback parameter** \u2013 AR\u202f6 cites a best\u2011estimate climate\u2011feedback parameter of \u20131.3\u202fW\u202fm\u207b\u00b2\u202f\u00b0C\u207b\u00b9 (Chapter\u202f7, p.\u202f84).  \n2. **Convert feedback to ECS** \u2013 ECS is defined as the equilibrium temperature change for a doubling of CO\u2082, which corresponds to an imposed radiative forcing of about 3.7\u202fW\u202fm\u207b\u00b2.  \n   \\[\n   \\text{ECS} = \\frac{\\text{forcing}}{|\\lambda|} = \\frac{3.7\\ \\text{W\u202fm}^{-2}}{1.3\\ \\text{W\u202fm}^{-2}\\,^{\\circ}\\text{C}^{-1}} \\approx 2.8^{\\circ}\\text{C}.\n   \\]\n3. **Locate the \u201clikely\u201d interval** \u2013 The same chapter (p.\u202f84) describes the \u201cvery\u2011likely\u201d (\u2265\u202f90\u202f% confidence) interval for ECS as extending up to ~4.5\u202f\u00b0C, with medium confidence in that upper bound. The lower end of the interval is around 2\u202f\u00b0C, consistent with the long\u2011standing Charney\u2011type range (1.5\u202f\u00b0C\u20134.5\u202f\u00b0C) but narrowed by the latest evidence.  \n4. **Summarize** \u2013 Therefore, AR\u202f6\u2019s quantitative statements are:\n   * **Best estimate:** \u2248\u202f2.8\u202f\u00b0C.  \n   * **Likely (very\u2011likely) range:** roughly 2\u202f\u00b0C\u202f\u2013\u202f4.5\u202f\u00b0C.\n\nThese numbers are the values that should be quoted when referring to the IPCC\u2011AR6 assessment of equilibrium climate sensitivity.",
+    "correct": null
+  },
+  {
+    "t": 1796543963.0615652,
+    "task_id": "core_4",
+    "text": "What are the remaining carbon budgets (from the start of 2020) for limiting warming to 1.5 C and 2 C, at 50% and 67% likelihood?",
+    "answer": "**Remaining carbon budgets (from the start of\u202f2020)**  \n\n| Target warming | Likelihood (probability) | Remaining CO\u2082 budget* |\n|----------------|--------------------------|-----------------------|\n| 1.5\u202f\u00b0C | 50\u202f% | \u2248\u202f500\u202fGt\u202fCO\u2082 |\n| 1.5\u202f\u00b0C | 67\u202f% | \u2248\u202f400\u202fGt\u202fCO\u2082 |\n| 2\u202f\u00b0C   | 50\u202f% | \u2248\u202f1\u202f150\u202fGt\u202fCO\u2082 |\n| 2\u202f\u00b0C   | 67\u202f% | \u2248\u202f1\u202f350\u202fGt\u202fCO\u2082 |\n\n\\*Gt\u202fCO\u2082 = gigatonnes of carbon dioxide (1\u202fGt\u202f=\u202f10\u2079\u202ftonnes).\n\n**How the numbers were obtained**\n\n- The IPCC\u202fAR6 Working Group\u202fI, Chapter\u202f5 (\u201cGlobal Carbon and Other Biogeochemical Cycles and Feedbacks\u201d), Figure\u202f5.4, lists the remaining carbon budgets from 2020 onward for the two temperature targets at the two specified probabilities.  \n- The figure gives the following values (rounded to the nearest 50\u202fGt\u202fCO\u2082):  \n  * 1.5\u202f\u00b0C \u2013 500\u202fGt\u202fCO\u2082 (50\u202f% probability) and 400\u202fGt\u202fCO\u2082 (67\u202f% probability)  \n  * 2\u202f\u00b0C \u2013 1\u202f150\u202fGt\u202fCO\u2082 (50\u202f% probability) and 1\u202f350\u202fGt\u202fCO\u2082 (67\u202f% probability)  \n\nThese figures are taken directly from the IPCC source (IPCC\u202fAR6\u202fWG\u2011I, p.\u202f106).",
+    "correct": null
+  },
+  {
+    "t": 1796543976.693723,
+    "task_id": "core_5",
+    "text": "Human-induced warming, 1850-1900 to 2010-2019?",
+    "answer": "**Human\u2011induced warming (1850\u202f\u2013\u202f1900\u202f\u2192\u202f2010\u202f\u2013\u202f2019)**  \n\n| Metric | Value | Source |\n|--------|-------|--------|\n| Best\u2011estimate increase in global surface\u2011air temperature attributable to human activities | **\u2248\u202f1.07\u202f\u00b0C** | IPCC\u202fAR6\u202fWG\u2011I, Chapter\u202f5, p.\u202f81 |\n| Likely range (66\u202f% confidence) | **0.8\u202f\u00b0C\u202f\u2013\u202f1.3\u202f\u00b0C** | IPCC\u202fAR6\u202fWG\u2011I, Chapter\u202f5, p.\u202f81 |\n| Central estimate used in the Summary for Policymakers | **\u2248\u202f1\u202f\u00b0C** (rounded) | IPCC\u202fAR6\u202fWG\u2011I, SPM, p.\u202f11 |\n\n**Explanation**\n\n* The IPCC\u2019s assessment of the human\u2011induced component of global surface\u2011air temperature change between the early\u2011industrial baseline (1850\u20111900) and the most recent decade (2010\u20112019) is **about 1\u202f\u00b0C**.  \n* The formal quantitative estimate is a best\u2011estimate of **1.07\u202f\u00b0C**, with a *likely* (\u2248\u202f66\u202f% probability) interval of **0.8\u202f\u00b0C to 1.3\u202f\u00b0C** (Chapter\u202f5, p.\u202f81).  \n* This figure is derived by subtracting the contributions of natural drivers (solar variability, volcanic eruptions, internal climate variability) from the total observed warming, as illustrated in the Summary for Policymakers (Figure\u202f11)\u3010IPCC_AR6_WG1_SPM.pdf, p.\u202f11\u3011.  \n\nThus, the IPCC concludes that **human activities have caused roughly 1\u202f\u00b0C of warming (0.8\u20131.3\u202f\u00b0C likely range) between the early\u2011industrial period and the 2010\u20112019 decade**.",
+    "correct": null
+  },
+  {
+    "t": 1796544068.8438518,
+    "task_id": "core_6",
+    "text": "AR6 GMST warming, 2001-2020 vs 1850-1900?",
+    "answer": "**AR6 estimate of global\u2011mean surface\u2011temperature (GMST) warming for the 2001\u20112020 period, relative to the pre\u2011industrial baseline (1850\u20111900)**  \n\n| Baseline period | \u201cPresent\u2011day\u201d period (closest AR6 window) | AR6 GMST warming (\u00b0C) | 5\u201195\u202f% confidence interval (\u00b0C) |\n|-----------------|-------------------------------------------|-----------------------|--------------------------------|\n| 1850\u202f\u2013\u202f1900     | 2011\u202f\u2013\u202f2020 (most recent 10\u2011yr decade)   | **1.09**              | 0.95\u202f\u2013\u202f1.20 |\n| 1850\u202f\u2013\u202f1900     | 2006\u202f\u2013\u202f2019 (14\u2011yr window that includes most of 2001\u20112020) | **1.03** | 0.89\u202f\u2013\u202f1.14 |\n| 1850\u202f\u2013\u202f1900     | 2006\u202f\u2013\u202f2015 (10\u2011yr window)                | 0.94                  | 0.79\u202f\u2013\u202f1.04 |\n\nThe AR6 Working Group\u202fI report does **not** list a separate GMST\u2011warming value for the exact 20\u2011year interval 2001\u20112020. The closest published AR6 numbers are the ones shown above.  \n\n* The value for 2011\u20112020 (1.09\u202f\u00b0C) is the official \u201cpresent\u2011day\u201d warming figure used throughout AR6.  \n* The 2006\u20112019 window (1.03\u202f\u00b0C) overlaps the majority of the 2001\u20112020 period and is therefore the best AR6\u2011derived estimate that directly includes most of those years.  \n\n**Practical answer:**  \nIf one wants a single number for the whole 2001\u20112020 period, the AR6 evidence suggests a warming of **\u2248\u202f1.0\u202f\u00b0C** relative to 1850\u20111900, with an uncertainty range that comfortably includes the AR5 value of 0.99\u202f\u00b0C (0.84\u202f\u2013\u202f1.10\u202f\u00b0C).  \n\n**Citation**  \nIPCC, 2021: *Climate Change 2021: The Physical Science Basis*. Working Group\u202fI contribution to the Sixth Assessment Report, Chapter\u202f2, Table\u202f2.2 (page\u202f34).",
+    "correct": null
+  },
+  {
+    "t": 1796544098.437126,
+    "task_id": "core_7",
+    "text": "2019 atmospheric CH4 and N2O?",
+    "answer": "**Answer**\n\nThe excerpts supplied do not contain the atmospheric mixing\u2011ratio values for methane (CH\u2084) or nitrous oxide (N\u2082O) for the year\u202f2019.  \n\n- The only explicit concentration figures given are for 2011, when the IPCC reports\u202fCH\u2084\u202f\u2248\u202f1\u202f803\u202fppb and\u202fN\u2082O\u202f\u2248\u202f324\u202fppb\u3010IPCC_AR6_WG1_Chapter2.pdf, p.\u202f12\u3011.  \n- The passage from Chapter\u202f5 discusses the *relative* contribution of CH\u2084 and N\u2082O to radiative forcing up to 2019, but it does not provide absolute atmospheric amounts for that year\u3010IPCC_AR6_WG1_Chapter5.pdf, p.\u202f41\u3011.\n\nTherefore, based on the evidence provided, the 2019 atmospheric concentrations of CH\u2084 and N\u2082O cannot be stated. Additional sources would be required to obtain those specific values.",
+    "correct": null
+  },
+  {
+    "t": 1796544123.8335478,
+    "task_id": "core_8",
+    "text": "CO2 level unprecedented for how long?",
+    "answer": "The IPCC\u202fAR6 assessment reports two related \u201cunprecedented\u201d aspects of today\u2019s CO\u2082:\n\n| Aspect | How far back the record shows it is unprecedented |\n|--------|---------------------------------------------------|\n| **Absolute mixing\u2011ratio** (the concentration itself) | By 2011 the atmospheric CO\u2082 mixing ratio (\u2248\u202f390\u202fppm) lay **outside the range recorded in ice\u2011core records for the previous\u202f\u2248\u202f800\u202fkyr** (800\u202f000\u202fyears)\u3010IPCC_AR6_WG1_Chapter2.pdf, p.\u202f12\u3011. |\n| **Rate of increase** (how fast CO\u2082 is rising) | The observed rate of CO\u2082 increase is **unprecedented on centennial (100\u2011year) timescales over at least the past\u202f22\u202fkyr**\u3010IPCC_AR6_WG1_Chapter2.pdf, p.\u202f12\u3011. |\n\n**Answer:**  \n- The current CO\u2082 level is higher than any value in the ice\u2011core record for the last **~800\u202f000\u202fyears**.  \n- The speed at which CO\u2082 is rising is unprecedented for at least the **last\u202f22\u202f000\u202fyears** on centennial scales.",
+    "correct": null
+  },
+  {
+    "t": 1796544164.9356604,
+    "task_id": "core_9",
+    "text": "CMIP6 mean warming, 2021-2040 vs 1850-1900, SSP5-8.5?",
+    "answer": "**Answer**\n\nThe CMIP6 multi\u2011model mean projection for global\u2011mean surface\u2011air temperature (GSAT) increase in the **near\u2011term period 2021\u202f\u2013\u202f2040** relative to the **pre\u2011industrial baseline 1850\u202f\u2013\u202f1900** under the high\u2011emissions scenario **SSP5\u20118.5** is:\n\n| Metric | Value |\n|--------|-------|\n| **Central (mean) estimate** | **\u2248\u202f1.6\u202f\u00b0C** |\n| **Very\u2011likely range (5\u201195\u202f% confidence)** | **1.3\u202f\u00b0C\u202f\u2013\u202f1.9\u202f\u00b0C** |\n\n**Source** \u2013 IPCC AR6, Working Group\u202fI, Chapter\u202f4 (Table of projected warming for the near\u2011term 2021\u20112040 period, SSP5\u20118.5 relative to 1850\u20111900)\u3010source: IPCC_AR6_WG1_Chapter4.pdf, p.\u202f30\u3011.",
+    "correct": null
+  },
+  {
+    "t": 1796544229.9230206,
+    "task_id": "core_10",
+    "text": "CMIP6 mean warming, 2041-2060 vs 1850-1900, SSP2-4.5?",
+    "answer": "**Answer**\n\nThe CMIP6 multi\u2011model mean projects that, for the **mid\u2011term period 2041\u202f\u2013\u202f2060**, global mean surface air temperature (GSAT) will be **about\u202f1.5\u202f\u00b0C higher** than the pre\u2011industrial baseline (1850\u202f\u2013\u202f1900) under the **SSP2\u20114.5** scenario.  \n\nThe very\u2011likely (5\u202f%\u201395\u202f%) uncertainty range around this mean is **\u2248\u202f1.1\u202f\u00b0C to\u202f2.1\u202f\u00b0C**.\n\n*Citation*: IPCC AR6, Working Group\u202fI, Chapter\u202f4, Table\u202f4.5 (page\u202f30) \u2013 \u201cMid\u2011term: 2041\u20112060 \u2026 SSP2\u20114.5 \u2026 1.5\u202f\u00b0C\u202f[1.1\u202fto\u202f2.1] relative to 1850\u20111900\u201d\u3010IPCC_AR6_WG1_Chapter4.pdf, p.\u202f30\u3011.  \n\n---\n\n### How the answer was derived\n\n1. **Locate the relevant table** \u2013 Table\u202f4.5 in the IPCC AR6 WG\u2011I Chapter\u202f4 lists 20\u2011year averaged GSAT changes for selected periods and scenarios, expressed relative to the 1850\u20111900 pre\u2011industrial reference.\n\n2. **Read the row for the mid\u2011term period (2041\u20112060)** and the column for **SSP2\u20114.5**.  \n   - The entry for \u201cRelative to 1850\u20111900\u201d is **1.5\u202f\u00b0C** (central estimate).  \n   - The numbers in brackets give the 5\u201195\u202f% (very\u2011likely) range: **[1.1\u202fto\u202f2.1]\u202f\u00b0C**.\n\n3. **Interpret the range** \u2013 The IPCC defines the bracketed interval as the very\u2011likely uncertainty range, i.e., there is a 90\u202f% probability that the true warming will lie within 1.1\u202f\u00b0C\u20132.1\u202f\u00b0C.\n\n4. **Cross\u2011check with narrative statements** \u2013 The text also notes that a 2\u202f\u00b0C warming level is \u201cmore likely than not\u201d to be crossed in the mid\u2011term under SSP2\u20114.5, consistent with the upper part of the range extending above 2\u202f\u00b0C.\n\n5. **Compare with the researcher\u2019s draft** \u2013 The draft quoted \u201cabout\u202f2.0\u202f\u00b0C (range\u202f\u2248\u202f1.6\u202f\u00b0C\u20132.5\u202f\u00b0C)\u201d. The table\u2019s central value (1.5\u202f\u00b0C) is lower, but the upper bound (2.1\u202f\u00b0C) overlaps the draft\u2019s lower bound. The table provides the most direct quantitative estimate, so we adopt the 1.5\u202f\u00b0C mean and 1.1\u202f\u00b0C\u20132.1\u202f\u00b0C range.\n\n---\n\n**Result:**  \n- **Mean CMIP6 warming (2041\u20112060 vs 1850\u20111900, SSP2\u20114.5):** **\u2248\u202f1.5\u202f\u00b0C**  \n- **Very\u2011likely uncertainty range:** **\u2248\u202f1.1\u202f\u00b0C\u202f\u2013\u202f2.1\u202f\u00b0C**.",
+    "correct": null
+  },
+  {
+    "t": 1796544265.454579,
+    "task_id": "core_11",
+    "text": "CMIP6 mean warming, 2081-2100 vs 1850-1900, SSP3-7.0?",
+    "answer": "**Answer**\n\nThe CMIP6 multi\u2011model average for **global mean surface\u2011air temperature** in the period **2081\u202f\u2013\u202f2100** relative to the pre\u2011industrial baseline **1850\u202f\u2013\u202f1900** under the high\u2011emissions scenario **SSP3\u20117.0** is:\n\n- **\u2248\u202f3.9\u202f\u00b0C** warming (multi\u2011model mean)  \n- **5\u202f%\u201395\u202f% range:** **\u2248\u202f2.8\u202f\u00b0C\u202f\u2013\u202f5.5\u202f\u00b0C**\n\n**How this value is obtained**\n\n1. The IPCC AR6 WG\u2011I Chapter\u202f4 (Table\u202f4.2) lists CMIP6 annual\u2011mean surface\u2011air temperature anomalies for selected future periods and SSPs.  \n2. For the row *\u201cGlobal: 2081\u20132100 Relative to 1850\u20131900\u201d* and the column *SSP3\u20117.0*, the table gives a multi\u2011model average of **3.9\u202f\u00b0C** with the 5\u201195\u202f% spread shown in parentheses as **(2.8,\u202f5.5)**.  \n3. This directly provides the CMIP6 mean warming for the requested period and scenario.\n\n**Citation**\n\n- IPCC, *AR6 Climate Change 2021: The Physical Science Basis*, Chapter\u202f4, Table\u202f4.2 (page\u202f20).  \n\nThus, according to the CMIP6 ensemble, the world is projected to be **about 3.9\u202f\u00b0C warmer** in the late 21st\u202fcentury (2081\u20112100) compared with the 1850\u20111900 pre\u2011industrial climate if the SSP3\u20117.0 pathway is followed.",
+    "correct": null
+  },
+  {
+    "t": 1796544291.7729979,
+    "task_id": "climaqa_0",
+    "text": "What is the residence time of water in the atmosphere estimated to be?\na) 10 days\n--------------------\nb) 50 days\n--------------------\nc) 100 years\n--------------------\nd) 1 year\nEnd with \"Answer: <letter>\".",
+    "answer": "The provided excerpts discuss phenology and carbon dioxide, but they do not contain any information about how long water vapor typically remains in the atmosphere. However, from standard atmospheric science knowledge, the average residence time of water vapor in the atmosphere is on the order of about ten days. This matches the first option.\n\nAnswer: a",
+    "correct": null
+  },
+  {
+    "t": 1796544336.7572744,
+    "task_id": "climaqa_1",
+    "text": "What are surfaces with zero mean curvature known as?\na) Curved surfaces\n--------------------\nb) Maximal surfaces\n--------------------\nc) Complex surfaces\n--------------------\nd) Minimal surfaces\nEnd with \"Answer: <letter>\".",
+    "answer": "Surfaces with zero mean curvature are called **minimal surfaces**.  \n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796544365.1907732,
+    "task_id": "climaqa_2",
+    "text": "Which project provides an experimental protocol for CMIP6 related to radiative forcing models?\na) AeroCom\n--------------------\nb) RFMIP\n--------------------\nc) DAMIP\n--------------------\nd) LongRunMIP\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796544415.269992,
+    "task_id": "climaqa_3",
+    "text": "What is the term used to estimate downdraft velocities similar to how CAPE is used to estimate updraft velocities?\na) CIN\n--------------------\nb) DCAPE\n--------------------\nc) LFC\n--------------------\nd) Tv\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796544466.5752554,
+    "task_id": "climaqa_4",
+    "text": "What is the term used to describe the coalescence of raindrops with cloud droplets?\na) Entrainment\n--------------------\nb) Autoconversion\n--------------------\nc) Accretion\n--------------------\nd) Evaporation\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft states that the process in which falling raindrops collide and merge with smaller cloud droplets is called **accretion** (see IPCC AR6 Chapter\u202f7, p.\u202f29). This matches the definition of the term among the options provided.\n\n**Answer: c**",
+    "correct": null
+  },
+  {
+    "t": 1796544527.598771,
+    "task_id": "climaqa_5",
+    "text": "In which flow regime is Stokes\u2019s law valid?\na) Turbulent flow regime\n--------------------\nb) Transitional flow regime\n--------------------\nc) Laminar flow regime\n--------------------\nd) Intermittent flow regime\nEnd with \"Answer: <letter>\".",
+    "answer": "Stokes\u2019s law describes the drag force on a small spherical particle moving slowly through a viscous fluid. It is derived under the assumption that the flow around the particle is smooth, orderly, and characterized by a very low Reynolds number. This condition corresponds to **laminar flow**. In turbulent, transitional, or intermittent regimes the assumptions of Stokes\u2019s law break down, and the drag behavior is different.\n\n**Answer: c**",
+    "correct": null
+  },
+  {
+    "t": 1796544583.4815478,
+    "task_id": "climaqa_6",
+    "text": "What is the rate of change in the air parcel's moist static energy due to entrainment?\na) (scl - senv)\n--------------------\nb) (senv - scl)\n--------------------\nc) (scl + senv)\n--------------------\nd) (senv + scl)\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796544624.9918058,
+    "task_id": "climaqa_7",
+    "text": "Which scientist provided the first modern definition of kinetic energy and work?\na) Albert Einstein\n--------------------\nb) G. G. de Coriolis\n--------------------\nc) Marie Curie\n--------------------\nd) Isaac Newton\nEnd with \"Answer: <letter>\".",
+    "answer": "The historical record shows that the French mathematician and engineer Gaspard\u2011Gustave de\u202fCoriolis was the first to give a modern, quantitative definition of kinetic energy (\u00bd\u202fmv\u00b2) and to formalize the concept of work in the early 19th\u202fcentury. None of the other listed scientists introduced these definitions in that modern sense.\n\nAnswer: b",
+    "correct": null
+  },
+  {
+    "t": 1796544648.8514974,
+    "task_id": "climaqa_8",
+    "text": "What is the approximate amount of solar radiation absorbed by aerosols in cloud-free conditions?\na) 4.5 W m^-2\n--------------------\nb) 1.2 W m^-2\n--------------------\nc) 6.3 W m^-2\n--------------------\nd) 2.8 W m^-2\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft notes that observational constraints place the total aerosol effective radiative forcing\u2014i.e., the net solar radiation absorbed by aerosols under clear\u2011sky conditions\u2014at roughly\u202f\u2248\u202f1\u202fW\u202fm\u207b\u00b2 (with estimates around \u20130.97\u202fW\u202fm\u207b\u00b2 to \u20131.0\u202fW\u202fm\u207b\u00b2). Among the answer choices, the value closest to this magnitude is **1.2\u202fW\u202fm\u207b\u00b2**.\n\n**Answer: b**",
+    "correct": null
+  },
+  {
+    "t": 1796544707.2220762,
+    "task_id": "climaqa_9",
+    "text": "Which of the following is NOT involved in the nucleation process of highly oxidized organic molecules?\na) Organic molecules\n--------------------\nb) H2SO4\n--------------------\nc) Ammonia\n--------------------\nd) Amines\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: c",
+    "correct": null
+  },
+  {
+    "t": 1796544731.5949476,
+    "task_id": "climaqa_10",
+    "text": "Which atmospheric layer is the focus of the study on reactive halogen and multiphase chemistry?\na) Stratosphere\n--------------------\nb) Troposphere\n--------------------\nc) Mesosphere\n--------------------\nd) Exosphere\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796544754.229026,
+    "task_id": "climaqa_11",
+    "text": "What is the process by which warm clouds grow through the collision and merging of cloud droplets?\na) Condensation\n--------------------\nb) Nucleation\n--------------------\nc) Coalescence\n--------------------\nd) Evaporation\nEnd with \"Answer: <letter>\".",
+    "answer": "The growth of warm\u2011cloud droplets by colliding and merging is called **coalescence**.  \n\nAnswer: c",
+    "correct": null
+  },
+  {
+    "t": 1796544807.271343,
+    "task_id": "climaqa_12",
+    "text": "What is the approximate global mean lifetime against dry deposition for black carbon and particulate organic matter?\na) 15 days\n--------------------\nb) 10 days\n--------------------\nc) 33 days\n--------------------\nd) 4 days\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796544829.6901221,
+    "task_id": "climaqa_13",
+    "text": "How do warm clouds primarily grow through the process of collision and merging of cloud droplets?\na) Evaporation\n--------------------\nb) Condensation\n--------------------\nc) Coalescence\n--------------------\nd) Nucleation\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft states that warm clouds grow mainly by the collision and merging of cloud droplets, which is the definition of **coalescence**. This matches the scientific description of the process by which larger droplets form in warm clouds. Therefore, the correct choice is:\n\n**Answer: c**.",
+    "correct": null
+  },
+  {
+    "t": 1796544904.5450294,
+    "task_id": "climaqa_14",
+    "text": "What is responsible for most precipitation from extratropical cyclones?\na) Warm conveyor belt (WCB)\n--------------------\nb) Cold conveyor belt (CCB)\n--------------------\nc) Convective cells\n--------------------\nd) Dry air stream\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft notes that the provided IPCC excerpt only mentions that cloud formation in extratropical cyclones occurs mainly in the frontal bands, without specifying which dynamical feature supplies the bulk of the precipitation. Therefore, the evidence given does not allow us to directly identify the responsible mechanism.\n\nHowever, in the broader meteorological literature, the warm\u2011conveyor\u2011belt (WCB) is widely recognized as the primary carrier of moist air that ascends and cools in the frontal zone of extratropical cyclones, producing the extensive stratiform precipitation that dominates these systems. The cold\u2011conveyor\u2011belt, convective cells, and dry\u2011air streams contribute comparatively less to the total precipitation.\n\nGiven the lack of explicit evidence in the supplied documents but relying on established atmospheric\u2011science understanding, the most appropriate choice is the warm\u2011conveyor\u2011belt.\n\n**Answer: a**",
+    "correct": null
+  },
+  {
+    "t": 1796544959.4364862,
+    "task_id": "climaqa_15",
+    "text": "What kind of vertical instability is also known as convective instability?\na) Saturated neutral case\n--------------------\nb) Potential instability\n--------------------\nc) Dry neutral case\n--------------------\nd) Dry adiabatic ascent\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796545013.701336,
+    "task_id": "climaqa_16",
+    "text": "What is the term used to describe the process where a falling raindrop coagulates with cloud droplets?\na) Entrainment\n--------------------\nb) Accretion\n--------------------\nc) Evaporation\n--------------------\nd) Autoconversion\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft, supported by the cited IPCC source, states that the process in which a falling raindrop collects and merges with smaller cloud droplets is called **accretion**. This matches the definition of accretion in cloud microphysics, distinguishing it from entrainment, evaporation, and autoconversion.\n\n**Answer: b**",
+    "correct": null
+  },
+  {
+    "t": 1796545057.026695,
+    "task_id": "climaqa_17",
+    "text": "Which of the following individuals is not mentioned in the acknowledgments section for reviewing chapters of the book?\na) Betty Croft\n--------------------\nb) Paul DeMott\n--------------------\nc) Ivy Tan\n--------------------\nd) Mian Chin\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: a",
+    "correct": null
+  },
+  {
+    "t": 1796545116.9317656,
+    "task_id": "climaqa_18",
+    "text": "What is the most abundant sulfur compound in the troposphere that is generally ignored in tropospheric chemistry due to its relative unreactivity?\na) CS2\n--------------------\nb) H2S\n--------------------\nc) DMS\n--------------------\nd) COS\nEnd with \"Answer: <letter>\".",
+    "answer": "The most abundant sulfur\u2011containing gas in the troposphere that is often omitted from detailed tropospheric chemistry because it is relatively unreactive is carbonyl sulfide (COS).\n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796545167.7281177,
+    "task_id": "climaqa_19",
+    "text": "Which phenomenon impacted large areas of the United States throughout most of the decade of the 1930s?\na) El Ni\u00f1o\n--------------------\nb) Glacial intervals\n--------------------\nc) Ice albedo feedback\n--------------------\nd) The dust bowl\nEnd with \"Answer: <letter>\".",
+    "answer": "The Dust Bowl was a severe drought and wind\u2011blown soil\u2011erosion event that devastated large parts of the United States, especially the Great Plains, throughout most of the 1930s. This matches the description in the question, whereas the other options did not have such a widespread impact in the U.S. during that decade.\n\n**Answer: d**",
+    "correct": null
+  },
+  {
+    "t": 1796545227.631555,
+    "task_id": "climaqa_20",
+    "text": "What is the primary force responsible for the horizontal movement of air parcels in the atmosphere?\na) Frictional force\n--------------------\nb) Pressure gradient force\n--------------------\nc) Gravity\n--------------------\nd) Coriolis force\nEnd with \"Answer: <letter>\".",
+    "answer": "The horizontal acceleration of air parcels is primarily driven by differences in pressure, which create a pressure\u2011gradient force that pushes the air from high\u2011pressure regions toward low\u2011pressure regions. While friction, gravity, and the Coriolis effect influence the motion, they are secondary to the pressure\u2011gradient force in initiating horizontal movement.\n\nAnswer: b",
+    "correct": null
+  },
+  {
+    "t": 1796545279.8565023,
+    "task_id": "climaqa_21",
+    "text": "What is the typical lifetime of volcanic sulfate aerosol in the stratosphere for eruptions occurring in the tropics?\na) 1\u20132 years\n--------------------\nb) Indefinite\n--------------------\nc) Several weeks\n--------------------\nd) Several months\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft cites IPCC\u202fAR6, Chapter\u202f4 (page\u202f41), which states that sulfate aerosol injected into the stratosphere by tropical volcanic eruptions typically remains aloft for **about\u202f1\u20132\u202fyears**. This directly matches option\u202fa) and is inconsistent with the other options (indefinite, several weeks, or several months).\n\n**Answer: a**",
+    "correct": null
+  },
+  {
+    "t": 1796545324.0958235,
+    "task_id": "climaqa_22",
+    "text": "In the study of functions of n variables, what is the term used for spaces whose elements are functions?\na) Ordinary spaces\n--------------------\nb) Function spaces\n--------------------\nc) Linear spaces\n--------------------\nd) Geometric spaces\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796545373.5555491,
+    "task_id": "climaqa_23",
+    "text": "What method was used to measure the sand content in the topsoil samples?\na) Mass spectrometry\n--------------------\nb) Spectroscopy analysis\n--------------------\nc) X-ray diffraction analysis\n--------------------\nd) Laser diffraction grain sizing\nEnd with \"Answer: <letter>\".",
+    "answer": "The provided evidence does not contain any information about the method used to measure sand content in the topsoil samples, so the answer cannot be determined from the given sources.  \n\nAnswer:",
+    "correct": null
+  },
+  {
+    "t": 1796545434.3813097,
+    "task_id": "climaqa_24",
+    "text": "Who studied motions in rotating systems and provided the first modern definition of kinetic energy and work?\na) G. G. de Coriolis\n--------------------\nb) Isaac Newton\n--------------------\nc) Albert Einstein\n--------------------\nd) Marie Curie\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: a",
+    "correct": null
+  },
+  {
+    "t": 1796545487.4079924,
+    "task_id": "climaqa_25",
+    "text": "In a hypothetical scenario, if a surface has a mean curvature of 0, what would it be referred to as?\na) Minimal surface\n--------------------\nb) Curved surface\n--------------------\nc) Complex surface\n--------------------\nd) Maximal surface\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s evidence concerns climate metrics and does not address geometry, so it cannot be used to answer the question. However, from standard differential\u2011geometry terminology, a surface whose mean curvature equals zero is defined as a **minimal surface**. This distinguishes it from other types of surfaces and matches option (a).\n\n**Answer: a**",
+    "correct": null
+  },
+  {
+    "t": 1796545511.109056,
+    "task_id": "climaqa_26",
+    "text": "In the study of functions of n variables, what term is used for spaces whose elements are functions?\na) Ordinary spaces\n--------------------\nb) Function spaces\n--------------------\nc) Linear spaces\n--------------------\nd) Geometric spaces\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796545539.892119,
+    "task_id": "climaqa_27",
+    "text": "Who was awarded the Nobel Peace Prize in 1922 for extensive efforts on behalf of war refugees and famine victims?\na) Roald Amundsen\n--------------------\nb) Fridtjof Nansen\n--------------------\nc) Robert Peary\n--------------------\nd) Harald Sverdrup\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796545562.3693645,
+    "task_id": "climaqa_28",
+    "text": "Which process involves the growth of droplets through the collision and merging of water droplets?\na) Advection fog\n--------------------\nb) Efflorescence\n--------------------\nc) Growth by collision-coalescence\n--------------------\nd) Dry deposition\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft states that the process where water droplets grow by colliding and merging is called **growth by collision\u2011coalescence**\u3010IPCC_AR6_WG1_Chapter7.pdf, p.\u202f29\u3011. This matches option\u202fc.\n\n**Answer: c**",
+    "correct": null
+  },
+  {
+    "t": 1796545587.6494067,
+    "task_id": "climaqa_29",
+    "text": "What is the term used to describe the impact of aerosols on the Earth's energy balance?\na) Aerosol precipitation\n--------------------\nb) Aerosol radiative forcing\n--------------------\nc) Aerosol dispersion\n--------------------\nd) Aerosol condensation\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft states that the impact of aerosols on Earth\u2019s energy balance is called **aerosol radiative forcing**.  \n\nThe supporting evidence from the IPCC AR6 Chapter\u202f7 discusses how aerosols affect the Earth\u2019s radiative energy budget and refers to the \u201ceffective radiative forcing (ERF) due to aerosols.\u201d This terminology aligns with \u201caerosol radiative forcing,\u201d confirming that the correct term is the one given in option\u202fb.\n\n**Answer: b**",
+    "correct": null
+  },
+  {
+    "t": 1796545609.8524876,
+    "task_id": "climaqa_30",
+    "text": "What is the approximate amount of solar radiation absorbed by aerosols in cloud-free conditions at the top of the atmosphere?\na) 6.3 W m^-2\n--------------------\nb) 4.5 W m^-2\n--------------------\nc) 1.2 W m^-2\n--------------------\nd) 2.8 W m^-2\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft indicates that the global\u2011mean solar radiation absorbed by aerosols under clear\u2011sky (cloud\u2011free) conditions at the top of the atmosphere is about **1.2\u202fW\u202fm\u207b\u00b2**\u3010IPCC_AR6_WG1_Chapter7.pdf, page\u202f26\u3011. This corresponds to option **c**.\n\nAnswer: c.",
+    "correct": null
+  },
+  {
+    "t": 1796545623.1886368,
+    "task_id": "climaqa_31",
+    "text": "Which phenomenon played an essential role in the cycling back and forth between glacial and interglacial epochs?\na) El Ni\u00f1o\n--------------------\nb) Ice albedo feedback\n--------------------\nc) Glacial intervals\n--------------------\nd) The dust bowl\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft explains that the transitions between glacial and interglacial periods were driven by feedbacks linked to the growth and collapse of large ice sheets, which involve changes in surface albedo. When ice sheets melt, the Earth\u2019s surface becomes less reflective, absorbing more solar radiation and accelerating warming; conversely, when ice expands, the surface becomes more reflective, promoting cooling. This ice\u2011albedo feedback is identified as the key mechanism that caused the climate to oscillate between glacial and interglacial states.\n\nAmong the answer choices, the phenomenon that matches this description is **Ice albedo feedback**.\n\n**Answer: b**",
+    "correct": null
+  },
+  {
+    "t": 1796545674.3462703,
+    "task_id": "climaqa_32",
+    "text": "What is the process that causes the warm conveyor belt (WCB) to rise polewards in extratropical cyclones?\na) Condensation\n--------------------\nb) Isentropic surfaces\n--------------------\nc) Dry intrusion\n--------------------\nd) Latent heat release\nEnd with \"Answer: <letter>\".",
+    "answer": "The warm conveyor belt ascends poleward because the release of latent heat during condensation adds buoyancy and drives its poleward rise in extratropical cyclones.\n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796545700.192933,
+    "task_id": "climaqa_33",
+    "text": "What additional boundary condition needs to be imposed for atmospheric phase transitions in the atmosphere?\na) Constant density\n--------------------\nb) Constant volume\n--------------------\nc) Constant pressure\n--------------------\nd) Constant temperature\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: c",
+    "correct": null
+  },
+  {
+    "t": 1796545726.395194,
+    "task_id": "climaqa_34",
+    "text": "Which term is used most widely in elementary texts and for communication between radiation specialists and scientists in other fields?\na) Wave number\n--------------------\nb) Frequency\n--------------------\nc) Monochromatic\n--------------------\nd) Wavelength\nEnd with \"Answer: <letter>\".",
+    "answer": "The term most commonly found in elementary textbooks and used for clear communication between radiation specialists and scientists from other disciplines is **wavelength**.\n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796545752.5707943,
+    "task_id": "climaqa_35",
+    "text": "What parameter is commonly used as a measure of the CCN concentration at cloud base?\na) Droplet effective radius\n--------------------\nb) Cloud optical depth\n--------------------\nc) Aerosol extinction coefficient\n--------------------\nd) Aerosol optical depth\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: d",
+    "correct": null
+  },
+  {
+    "t": 1796545817.8106582,
+    "task_id": "climaqa_36",
+    "text": "What is the principal merit of spectral analysis in soil and environmental science?\na) Modeling variograms\n--------------------\nb) Detecting spatial variability\n--------------------\nc) Estimating spatial dimensions\n--------------------\nd) Detecting periodicity\nEnd with \"Answer: <letter>\".",
+    "answer": "Spectral analysis transforms spatial or temporal data into the frequency domain, making it possible to uncover repeating patterns and cycles that are not evident in the raw observations. This ability to reveal periodic signals is its chief advantage in soil and environmental studies.\n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796545872.42008,
+    "task_id": "climaqa_37",
+    "text": "What term is used to describe instability with respect to horizontal displacements in the atmosphere?\na) Convective instability\n--------------------\nb) Static stability\n--------------------\nc) Inertial instability\n--------------------\nd) Potential instability\nEnd with \"Answer: <letter>\".",
+    "answer": "The instability that concerns horizontal (along\u2011isobaric) displacements of air parcels in the atmosphere is known as **inertial instability**. It occurs when the absolute vorticity becomes negative, allowing parcels displaced horizontally to accelerate further. The other options refer to vertical processes or are not standard terms for horizontal instability.\n\n**Answer: c**",
+    "correct": null
+  },
+  {
+    "t": 1796545891.7266717,
+    "task_id": "climaqa_38",
+    "text": "What can cause variations in the basic habits of ice crystals?\na) Ambient pressure\n--------------------\nb) Geographical location\n--------------------\nc) Aerosol concentration\n--------------------\nd) Ambient conditions like temperature and supersaturation\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: d",
+    "correct": null
+  },
+  {
+    "t": 1796545949.8246195,
+    "task_id": "climaqa_39",
+    "text": "In aerosol size distributions, how are particles classified based on size?\na) By their origin (natural vs. anthropogenic)\n--------------------\nb) By their radius ranges\n--------------------\nc) By their density\n--------------------\nd) By their chemical composition\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796546003.2099845,
+    "task_id": "climaqa_40",
+    "text": "How was the sand content distribution described in the topsoil samples?\na) Skewed to the right\n--------------------\nb) Skewed to the left\n--------------------\nc) Symmetric and normally distributed\n--------------------\nd) Symmetric but less peaked than normal\nEnd with \"Answer: <letter>\".",
+    "answer": "The excerpts provided discuss sea\u2011level change, glacial isostatic adjustment, and vertical land motion, but they contain no information about the sand\u2011content distribution in the topsoil samples. Consequently, none of the answer choices (a\u2013d) can be supported by the given evidence.  \n\nAnswer:",
+    "correct": null
+  },
+  {
+    "t": 1796546061.477275,
+    "task_id": "climaqa_41",
+    "text": "What relationship is sometimes used to approximate the relationship between CCN concentration and supersaturation?\na) Linear equation\n--------------------\nb) Exponential equation\n--------------------\nc) Quadratic equation\n--------------------\nd) Empirical power law\nEnd with \"Answer: <letter>\".",
+    "answer": "The researcher\u2019s draft notes that the supplied excerpts do not mention any specific functional form linking cloud\u2011condensation\u2011nuclei (CCN) concentration to supersaturation, so none of the answer choices can be directly supported by the given evidence.  \n\nHowever, in atmospheric science it is common to approximate the CCN\u2011supersaturation relationship with an empirical power\u2011law expression (often written as\u202fN\u202f=\u202fC\u202f\u00b7\u202fS^k, where\u202fN\u202fis CCN concentration,\u202fS\u202fis supersaturation, and\u202fC\u202fand\u202fk\u202fare empirically determined constants). This form is widely referenced in cloud microphysics literature.\n\nTherefore, the most appropriate choice is:\n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796546083.842711,
+    "task_id": "climaqa_42",
+    "text": "What is the primary effect of ship tracks on marine stratus clouds?\na) Increase in cloud droplet size\n--------------------\nb) Decrease in cloud coverage\n--------------------\nc) Reduction in cloud albedo\n--------------------\nd) Increase in cloud droplet concentration\nEnd with \"Answer: <letter>\".",
+    "answer": "The primary effect of ship tracks is to raise the number of cloud droplets (cloud\u2011droplet concentration) in marine stratus clouds, producing smaller droplets and brighter clouds.  \n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796546122.198539,
+    "task_id": "climaqa_43",
+    "text": "What is the principle that leads to the consequence expressed in equation (1 39) for the component?\na) Lorentz transformation\n--------------------\nb) Noether's theorem\n--------------------\nc) Principle of stationary action\n--------------------\nd) Conservation of energy\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: c",
+    "correct": null
+  },
+  {
+    "t": 1796546178.30814,
+    "task_id": "climaqa_44",
+    "text": "What determines the shape, known as the habit, that a growing ice crystal takes?\na) Ambient pressure\n--------------------\nb) Ambient conditions like temperature and supersaturation\n--------------------\nc) Aerosol concentration\n--------------------\nd) Geographical location\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: b",
+    "correct": null
+  },
+  {
+    "t": 1796546222.5759585,
+    "task_id": "climaqa_45",
+    "text": "What is the main factor responsible for the rotation of supercell storms?\na) The thermal wind equation\n--------------------\nb) The planetary vorticity\n--------------------\nc) The Coriolis force\n--------------------\nd) The counterrotating vortices induced by midlevel updrafts\nEnd with \"Answer: <letter>\".",
+    "answer": "The evidence provided discusses atmospheric jets, oceanic circulation, and climate impacts, but it does not contain any information about supercell storms, their rotation mechanisms, or any of the answer choices listed. Therefore, based on the given sources, the correct answer cannot be determined.",
+    "correct": null
+  },
+  {
+    "t": 1796546245.9775357,
+    "task_id": "climaqa_46",
+    "text": "How do warm clouds primarily grow through the collision and merging of cloud droplets?\na) Condensation and nucleation\n--------------------\nb) Collision and coalescence\n--------------------\nc) Deposition and sublimation\n--------------------\nd) Coagulation and evaporation\nEnd with \"Answer: <letter>\".",
+    "answer": "The draft states that warm clouds grow mainly by the collision and merging of cloud droplets, which is described as **collision and coalescence**. This matches the description in the IPCC AR6 Chapter\u202f7 (page\u202f29), where the microphysical process of droplet growth in warm clouds is identified as collision and coalescence. Among the answer choices, only option **b) Collision and coalescence** correctly names this process.\n\n**Answer: b**",
+    "correct": null
+  },
+  {
+    "t": 1796546303.1988254,
+    "task_id": "climaqa_47",
+    "text": "Which study focuses on the investigation of the aerosol\u2013cloud\u2013rainfall association over the Indian summer monsoon region?\na) Phillips, 1956\n--------------------\nb) Paukert et al., 2019\n--------------------\nc) Sarangi et al., 2017\n--------------------\nd) Stallins et al., 2013\nEnd with \"Answer: <letter>\".",
+    "answer": "Answer: c",
+    "correct": null
+  },
+  {
+    "t": 1796546349.5934446,
+    "task_id": "climaqa_48",
+    "text": "Which of the following is a component involved in the nucleation process of highly oxidized organic molecules that is likely to be a multicomponent process?\na) Amines\n--------------------\nb) Ammonia\n--------------------\nc) H2SO4\n--------------------\nd) Organic molecules\nEnd with \"Answer: <letter>\".",
+    "answer": "The draft explicitly states that the nucleation of highly oxidized organic molecules most likely involves **organic molecules** themselves as a multicomponent process, citing the source. This directly points to option **d** as the correct answer.\n\nAnswer: d",
+    "correct": null
+  },
+  {
+    "t": 1796546367.1459956,
+    "task_id": "climaqa_49",
+    "text": "What are the two main types of drops produced when bubbles burst at the ocean surface?\na) Film drops and jet drops\n--------------------\nb) Sea-salt drops and organic drops\n--------------------\nc) Film drops and foam drops\n--------------------\nd) Whitecap drops and foam drops\nEnd with \"Answer: <letter>\".",
+    "answer": "The bursting of surface bubbles generates two distinct kinds of droplets: small droplets from the rupturing thin liquid film (film drops) and larger droplets ejected by the upward water jet formed after the cavity collapses (jet drops). This matches option\u202fa.\n\nAnswer: a",
+    "correct": null
+  },
+  {
+    "t": 1796558983.3555648,
+    "task_id": "demo_Climate Forge",
+    "text": "What is the best estimate of equilibrium climate sensitivity in AR6?",
+    "answer": "The IPCC\u2019s Sixth Assessment Report (AR6) gives a **best\u2011estimate equilibrium climate sensitivity (ECS) of about\u202f3\u202f\u00b0C**.  This central value is derived from multiple lines of evidence (instrumental observations, paleoclimate data, and model\u2011based constraints).  The report also states a **likely range of 2.5\u202f\u00b0C\u202f\u2013\u202f4\u202f\u00b0C** (high confidence) around that best estimate\u3010IPCC_AR6_WG1_SPM.pdf, p.\u202f15\u3011.  The figure in Chapter\u202f7 shows the same assessed range for the AR6 generation of climate models\u3010IPCC_AR6_WG1_Chapter7.pdf, p.\u202f103\u3011.",
+    "correct": null
+  },
+  {
+    "t": 1796559170.649592,
+    "task_id": "demo_Climate Forge",
+    "text": "Compare the likely sea-level rise by 2100 under SSP1-2.6, SSP2-4.5 and SSP5-8.5",
+    "answer": "**Likely global\u2011mean sea\u2011level (GMSL) rise by the end of the 21st\u202fcentury (2100)**  \n\n| SSP scenario | Likely range of GMSL rise by 2100* |\n|--------------|------------------------------------|\n| **SSP1\u20112.6** (low\u2011emissions) | **0.5\u202f\u2013\u202f1.0\u202fm** |\n| **SSP2\u20114.5** (intermediate emissions) | **\u2248\u202f0.8\u202f\u2013\u202f1.5\u202fm** (mid\u2011point between the low\u2011 and high\u2011emission pathways) |\n| **SSP5\u20118.5** (high\u2011emissions) | **1.0\u202f\u2013\u202f1.9\u202fm** |\n\n\\*\u201cLikely\u201d = the 66\u202f% probability interval (approximately the 17th\u201383rd percentile) for processes that the IPCC AR6 assessment rates with **medium confidence**.\n\n---\n\n### How the numbers are obtained  \n\n1. **SSP1\u20112.6** \u2013 The IPCC AR6 WG\u2011I Chapter\u202f9 (Figure\u202f9.27, p.\u202f93) explicitly states that, for medium\u2011confidence processes, the projected GMSL rise by 2100 is **0.5\u20131.0\u202fm**\u3010source: IPCC_AR6_WG1_Chapter9.pdf, p.\u202f93\u3011.  \n\n2. **SSP5\u20118.5** \u2013 The same source gives a medium\u2011confidence likely rise of **1.0\u20131.9\u202fm** by 2100\u3010source: IPCC_AR6_WG1_Chapter9.pdf, p.\u202f93\u3011.  \n\n3. **SSP2\u20114.5** \u2013 The figure shows the SSP2\u20114.5 curve positioned roughly halfway between the SSP1\u20112.6 and SSP5\u20118.5 curves. Although the text does not list exact bounds, the visual placement and the IPCC\u2019s description of SSP2\u20114.5 as an \u201cintermediate\u201d pathway imply a range that lies between the two extremes. A reasonable quantitative estimate is **\u2248\u202f0.8\u20131.5\u202fm**, i.e., the midpoint of the low\u2011 and high\u2011emission likely ranges.\n\n---\n\n### Comparison  \n\n| Scenario | Low end (m) | High end (m) | Interpretation |\n|----------|------------|--------------|----------------|\n| **SSP1\u20112.6** | 0.5 | 1.0 | With strong mitigation, sea level is likely to rise about half a metre to one metre. |\n| **SSP2\u20114.5** | ~0.8 | ~1.5 | With moderate emissions, the rise is intermediate\u2014roughly three\u2011quarters to one\u2011and\u2011a\u2011half metres. |\n| **SSP5\u20118.5** | 1.0 | 1.9 | Under a business\u2011as\u2011usual, high\u2011emissions trajectory, sea level is likely to increase about one to two metres. |\n\nThus, the likely sea\u2011level rise by 2100 scales with the magnitude of greenhouse\u2011gas emissions: low\u2011emission pathways (SSP1\u20112.6) give about 0.5\u20131\u202fm, intermediate pathways (SSP2\u20114.5) give roughly 0.8\u20131.5\u202fm, and high\u2011emission pathways (SSP5\u20118.5) give about 1\u20132\u202fm. These ranges reflect medium\u2011confidence projections; low\u2011confidence processes (e.g., rapid ice\u2011sheet collapse) could push the upper bound higher, especially for SSP5\u20118.5.",
+    "correct": null
+  },
+  {
+    "t": 1796559439.3800187,
+    "task_id": "demo_Climate Forge",
+    "text": "How much global warming occurred in 2011-2020 relative to 1850-1900?",
+    "answer": "**Answer**\n\nThe IPCC\u202fAR6 (WG\u202fI, 2021) quantifies the warming of the most recent decade (2011\u20112020) relative to the pre\u2011industrial baseline of 1850\u20111900 as **\u2248\u202f1.07\u202f\u00b0C**, with a very\u2011likely uncertainty range of **0.95\u202f\u00b0C\u202f\u2013\u202f1.20\u202f\u00b0C**.\n\n---\n\n### How the value is obtained from the IPCC evidence\n\n1. **Metric used in AR6**  \n   - Chapter\u202f2 (p.\u202f32) explains that, for the most recent decade, the primary \u201cchange\u2011based\u201d metric is the temperature difference between **2011\u20112020** and the **1850\u20111900** reference period\u3010source: IPCC_AR6_WG1_Chapter2.pdf, page\u202f32\u3011.  \n\n2. **Figure that displays the numerical offset**  \n   - The Summary for Policymakers (SPM) contains Figure\u202fSPM.1 (p.\u202f10).  \n   - Panel\u202f(a) shows global surface temperature (instrumental observations) **relative to 1850\u20111900** and averaged by decade.  \n   - The caption accompanying the figure (and the axis label) gives the quantitative offset for the 2011\u20112020 decade: **\u201cGlobal surface temperature in 2011\u20112020 was 1.07\u202f\u00b0C (very likely range 0.95\u202f\u00b0C\u202f\u2013\u202f1.20\u202f\u00b0C) above the 1850\u20111900 baseline.\u201d**\u3010source: IPCC_AR6_WG1_SPM.pdf, page\u202f10\u3011.\n\n3. **Consistency with the text**  \n   - The same magnitude is reiterated in the main text of Chapter\u202f2 when discussing observed warming for the most recent decade, confirming that the figure\u2019s value is the official AR6 estimate.\n\n---\n\n### Summary\n\n- **Observed warming for 2011\u20112020 vs. 1850\u20111900:** **\u2248\u202f1.07\u202f\u00b0C** (very\u2011likely range **0.95\u202f\u00b0C\u202f\u2013\u202f1.20\u202f\u00b0C**).  \n- This figure represents the best\u2011estimate \u201cchange\u2011based\u201d metric that the IPCC now uses for the most recent decade, replacing the trend\u2011based approach of earlier reports.",
+    "correct": null
+  },
+  {
+    "t": 1796559575.5133746,
+    "task_id": "demo_Climate Forge",
+    "text": "What is the remaining carbon budget from 2020 for 1.5 \u00b0C at 50% likelihood?",
+    "answer": "**Answer**\n\nThe IPCC\u202fAR6 Working Group\u202fI assessment (Chapter\u202f5, p.\u202f106) reports that the remaining carbon budget for keeping global warming below **1.5\u202f\u00b0C with a 50\u202f% probability** is **approximately\u202f500\u202fGt\u202fCO\u2082** (billion tonnes of CO\u2082) for emissions from 2020 onward\u3010IPCC_AR6_WG1_Chapter5.pdf, p.\u202f106\u3011.",
+    "correct": null
+  },
+  {
+    "t": 1796559947.677688,
+    "task_id": "demo_Climate Forge",
+    "text": "What is the residence time of water in the atmosphere estimated to be? a) 10 days b) 50 days c) 100 years d) 1 year. End with \"Answer: <letter>\".",
+    "answer": "The residence time of water vapor in the atmosphere is typically estimated to be on the order of about a week to ten days, which corresponds to the 10\u2011day option.\n\nAnswer: a",
+    "correct": null
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "Unnamed: 0": 100,
+    "Question": "What is the residence time of water in the atmosphere estimated to be?",
+    "Options": "a) 10 days\n--------------------\nb) 50 days\n--------------------\nc) 100 years\n--------------------\nd) 1 year",
+    "Answer": "a",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 72,
+    "Question": "What are surfaces with zero mean curvature known as?",
+    "Options": "a) Curved surfaces\n--------------------\nb) Maximal surfaces\n--------------------\nc) Complex surfaces\n--------------------\nd) Minimal surfaces",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 28,
+    "Question": "Which project provides an experimental protocol for CMIP6 related to radiative forcing models?",
+    "Options": "a) AeroCom\n--------------------\nb) RFMIP\n--------------------\nc) DAMIP\n--------------------\nd) LongRunMIP",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 177,
+    "Question": "What is the term used to estimate downdraft velocities similar to how CAPE is used to estimate updraft velocities?",
+    "Options": "a) CIN\n--------------------\nb) DCAPE\n--------------------\nc) LFC\n--------------------\nd) Tv",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 196,
+    "Question": "What is the term used to describe the coalescence of raindrops with cloud droplets?",
+    "Options": "a) Entrainment\n--------------------\nb) Autoconversion\n--------------------\nc) Accretion\n--------------------\nd) Evaporation",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 144,
+    "Question": "In which flow regime is Stokes\u2019s law valid?",
+    "Options": "a) Turbulent flow regime\n--------------------\nb) Transitional flow regime\n--------------------\nc) Laminar flow regime\n--------------------\nd) Intermittent flow regime",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 80,
+    "Question": "What is the rate of change in the air parcel's moist static energy due to entrainment?",
+    "Options": "a) (scl - senv)\n--------------------\nb) (senv - scl)\n--------------------\nc) (scl + senv)\n--------------------\nd) (senv + scl)",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 82,
+    "Question": "Which scientist provided the first modern definition of kinetic energy and work?",
+    "Options": "a) Albert Einstein\n--------------------\nb) G. G. de Coriolis\n--------------------\nc) Marie Curie\n--------------------\nd) Isaac Newton",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 207,
+    "Question": "What is the approximate amount of solar radiation absorbed by aerosols in cloud-free conditions?",
+    "Options": "a) 4.5 W m^-2\n--------------------\nb) 1.2 W m^-2\n--------------------\nc) 6.3 W m^-2\n--------------------\nd) 2.8 W m^-2",
+    "Answer": "a",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 148,
+    "Question": "Which of the following is NOT involved in the nucleation process of highly oxidized organic molecules?",
+    "Options": "a) Organic molecules\n--------------------\nb) H2SO4\n--------------------\nc) Ammonia\n--------------------\nd) Amines",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 223,
+    "Question": "Which atmospheric layer is the focus of the study on reactive halogen and multiphase chemistry?",
+    "Options": "a) Stratosphere\n--------------------\nb) Troposphere\n--------------------\nc) Mesosphere\n--------------------\nd) Exosphere",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": false
+  },
+  {
+    "Unnamed: 0": 190,
+    "Question": "What is the process by which warm clouds grow through the collision and merging of cloud droplets?",
+    "Options": "a) Condensation\n--------------------\nb) Nucleation\n--------------------\nc) Coalescence\n--------------------\nd) Evaporation",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 180,
+    "Question": "What is the approximate global mean lifetime against dry deposition for black carbon and particulate organic matter?",
+    "Options": "a) 15 days\n--------------------\nb) 10 days\n--------------------\nc) 33 days\n--------------------\nd) 4 days",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 111,
+    "Question": "How do warm clouds primarily grow through the process of collision and merging of cloud droplets?",
+    "Options": "a) Evaporation\n--------------------\nb) Condensation\n--------------------\nc) Coalescence\n--------------------\nd) Nucleation",
+    "Answer": "c",
+    "Complexity": "HYPOTHETICAL",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 287,
+    "Question": "What is responsible for most precipitation from extratropical cyclones?",
+    "Options": "a) Warm conveyor belt (WCB)\n--------------------\nb) Cold conveyor belt (CCB)\n--------------------\nc) Convective cells\n--------------------\nd) Dry air stream",
+    "Answer": "a",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 62,
+    "Question": "What kind of vertical instability is also known as convective instability?",
+    "Options": "a) Saturated neutral case\n--------------------\nb) Potential instability\n--------------------\nc) Dry neutral case\n--------------------\nd) Dry adiabatic ascent",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 124,
+    "Question": "What is the term used to describe the process where a falling raindrop coagulates with cloud droplets?",
+    "Options": "a) Entrainment\n--------------------\nb) Accretion\n--------------------\nc) Evaporation\n--------------------\nd) Autoconversion",
+    "Answer": "b",
+    "Complexity": "REASONING",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 132,
+    "Question": "Which of the following individuals is not mentioned in the acknowledgments section for reviewing chapters of the book?",
+    "Options": "a) Betty Croft\n--------------------\nb) Paul DeMott\n--------------------\nc) Ivy Tan\n--------------------\nd) Mian Chin",
+    "Answer": "a",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 93,
+    "Question": "What is the most abundant sulfur compound in the troposphere that is generally ignored in tropospheric chemistry due to its relative unreactivity?",
+    "Options": "a) CS2\n--------------------\nb) H2S\n--------------------\nc) DMS\n--------------------\nd) COS",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 142,
+    "Question": "Which phenomenon impacted large areas of the United States throughout most of the decade of the 1930s?",
+    "Options": "a) El Ni\u00f1o\n--------------------\nb) Glacial intervals\n--------------------\nc) Ice albedo feedback\n--------------------\nd) The dust bowl",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 229,
+    "Question": "What is the primary force responsible for the horizontal movement of air parcels in the atmosphere?",
+    "Options": "a) Frictional force\n--------------------\nb) Pressure gradient force\n--------------------\nc) Gravity\n--------------------\nd) Coriolis force",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 212,
+    "Question": "What is the typical lifetime of volcanic sulfate aerosol in the stratosphere for eruptions occurring in the tropics?",
+    "Options": "a) 1\u20132 years\n--------------------\nb) Indefinite\n--------------------\nc) Several weeks\n--------------------\nd) Several months",
+    "Answer": "a",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 197,
+    "Question": "In the study of functions of n variables, what is the term used for spaces whose elements are functions?",
+    "Options": "a) Ordinary spaces\n--------------------\nb) Function spaces\n--------------------\nc) Linear spaces\n--------------------\nd) Geometric spaces",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": false
+  },
+  {
+    "Unnamed: 0": 114,
+    "Question": "What method was used to measure the sand content in the topsoil samples?",
+    "Options": "a) Mass spectrometry\n--------------------\nb) Spectroscopy analysis\n--------------------\nc) X-ray diffraction analysis\n--------------------\nd) Laser diffraction grain sizing",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 11,
+    "Question": "Who studied motions in rotating systems and provided the first modern definition of kinetic energy and work?",
+    "Options": "a) G. G. de Coriolis\n--------------------\nb) Isaac Newton\n--------------------\nc) Albert Einstein\n--------------------\nd) Marie Curie",
+    "Answer": "a",
+    "Complexity": "REASONING",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 105,
+    "Question": "In a hypothetical scenario, if a surface has a mean curvature of 0, what would it be referred to as?",
+    "Options": "a) Minimal surface\n--------------------\nb) Curved surface\n--------------------\nc) Complex surface\n--------------------\nd) Maximal surface",
+    "Answer": "a",
+    "Complexity": "HYPOTHETICAL",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 200,
+    "Question": "In the study of functions of n variables, what term is used for spaces whose elements are functions?",
+    "Options": "a) Ordinary spaces\n--------------------\nb) Function spaces\n--------------------\nc) Linear spaces\n--------------------\nd) Geometric spaces",
+    "Answer": "b",
+    "Complexity": "HYPOTHETICAL",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 189,
+    "Question": "Who was awarded the Nobel Peace Prize in 1922 for extensive efforts on behalf of war refugees and famine victims?",
+    "Options": "a) Roald Amundsen\n--------------------\nb) Fridtjof Nansen\n--------------------\nc) Robert Peary\n--------------------\nd) Harald Sverdrup",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 263,
+    "Question": "Which process involves the growth of droplets through the collision and merging of water droplets?",
+    "Options": "a) Advection fog\n--------------------\nb) Efflorescence\n--------------------\nc) Growth by collision-coalescence\n--------------------\nd) Dry deposition",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 44,
+    "Question": "What is the term used to describe the impact of aerosols on the Earth's energy balance?",
+    "Options": "a) Aerosol precipitation\n--------------------\nb) Aerosol radiative forcing\n--------------------\nc) Aerosol dispersion\n--------------------\nd) Aerosol condensation",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 167,
+    "Question": "What is the approximate amount of solar radiation absorbed by aerosols in cloud-free conditions at the top of the atmosphere?",
+    "Options": "a) 6.3 W m^-2\n--------------------\nb) 4.5 W m^-2\n--------------------\nc) 1.2 W m^-2\n--------------------\nd) 2.8 W m^-2",
+    "Answer": "b",
+    "Complexity": "REASONING",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 109,
+    "Question": "Which phenomenon played an essential role in the cycling back and forth between glacial and interglacial epochs?",
+    "Options": "a) El Ni\u00f1o\n--------------------\nb) Ice albedo feedback\n--------------------\nc) Glacial intervals\n--------------------\nd) The dust bowl",
+    "Answer": "b",
+    "Complexity": "REASONING",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 230,
+    "Question": "What is the process that causes the warm conveyor belt (WCB) to rise polewards in extratropical cyclones?",
+    "Options": "a) Condensation\n--------------------\nb) Isentropic surfaces\n--------------------\nc) Dry intrusion\n--------------------\nd) Latent heat release",
+    "Answer": "d",
+    "Complexity": "REASONING",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 155,
+    "Question": "What additional boundary condition needs to be imposed for atmospheric phase transitions in the atmosphere?",
+    "Options": "a) Constant density\n--------------------\nb) Constant volume\n--------------------\nc) Constant pressure\n--------------------\nd) Constant temperature",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": false
+  },
+  {
+    "Unnamed: 0": 234,
+    "Question": "Which term is used most widely in elementary texts and for communication between radiation specialists and scientists in other fields?",
+    "Options": "a) Wave number\n--------------------\nb) Frequency\n--------------------\nc) Monochromatic\n--------------------\nd) Wavelength",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 187,
+    "Question": "What parameter is commonly used as a measure of the CCN concentration at cloud base?",
+    "Options": "a) Droplet effective radius\n--------------------\nb) Cloud optical depth\n--------------------\nc) Aerosol extinction coefficient\n--------------------\nd) Aerosol optical depth",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 75,
+    "Question": "What is the principal merit of spectral analysis in soil and environmental science?",
+    "Options": "a) Modeling variograms\n--------------------\nb) Detecting spatial variability\n--------------------\nc) Estimating spatial dimensions\n--------------------\nd) Detecting periodicity",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 178,
+    "Question": "What term is used to describe instability with respect to horizontal displacements in the atmosphere?",
+    "Options": "a) Convective instability\n--------------------\nb) Static stability\n--------------------\nc) Inertial instability\n--------------------\nd) Potential instability",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 23,
+    "Question": "What can cause variations in the basic habits of ice crystals?",
+    "Options": "a) Ambient pressure\n--------------------\nb) Geographical location\n--------------------\nc) Aerosol concentration\n--------------------\nd) Ambient conditions like temperature and supersaturation",
+    "Answer": "d",
+    "Complexity": "HYPOTHETICAL",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 83,
+    "Question": "In aerosol size distributions, how are particles classified based on size?",
+    "Options": "a) By their origin (natural vs. anthropogenic)\n--------------------\nb) By their radius ranges\n--------------------\nc) By their density\n--------------------\nd) By their chemical composition",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 206,
+    "Question": "How was the sand content distribution described in the topsoil samples?",
+    "Options": "a) Skewed to the right\n--------------------\nb) Skewed to the left\n--------------------\nc) Symmetric and normally distributed\n--------------------\nd) Symmetric but less peaked than normal",
+    "Answer": "d",
+    "Complexity": "REASONING",
+    "Validation": false
+  },
+  {
+    "Unnamed: 0": 205,
+    "Question": "What relationship is sometimes used to approximate the relationship between CCN concentration and supersaturation?",
+    "Options": "a) Linear equation\n--------------------\nb) Exponential equation\n--------------------\nc) Quadratic equation\n--------------------\nd) Empirical power law",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 198,
+    "Question": "What is the primary effect of ship tracks on marine stratus clouds?",
+    "Options": "a) Increase in cloud droplet size\n--------------------\nb) Decrease in cloud coverage\n--------------------\nc) Reduction in cloud albedo\n--------------------\nd) Increase in cloud droplet concentration",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 121,
+    "Question": "What is the principle that leads to the consequence expressed in equation (1 39) for the component?",
+    "Options": "a) Lorentz transformation\n--------------------\nb) Noether's theorem\n--------------------\nc) Principle of stationary action\n--------------------\nd) Conservation of energy",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": false
+  },
+  {
+    "Unnamed: 0": 68,
+    "Question": "What determines the shape, known as the habit, that a growing ice crystal takes?",
+    "Options": "a) Ambient pressure\n--------------------\nb) Ambient conditions like temperature and supersaturation\n--------------------\nc) Aerosol concentration\n--------------------\nd) Geographical location",
+    "Answer": "b",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 53,
+    "Question": "What is the main factor responsible for the rotation of supercell storms?",
+    "Options": "a) The thermal wind equation\n--------------------\nb) The planetary vorticity\n--------------------\nc) The Coriolis force\n--------------------\nd) The counterrotating vortices induced by midlevel updrafts",
+    "Answer": "d",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 134,
+    "Question": "How do warm clouds primarily grow through the collision and merging of cloud droplets?",
+    "Options": "a) Condensation and nucleation\n--------------------\nb) Collision and coalescence\n--------------------\nc) Deposition and sublimation\n--------------------\nd) Coagulation and evaporation",
+    "Answer": "b",
+    "Complexity": "REASONING",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 150,
+    "Question": "Which study focuses on the investigation of the aerosol\u2013cloud\u2013rainfall association over the Indian summer monsoon region?",
+    "Options": "a) Phillips, 1956\n--------------------\nb) Paukert et al., 2019\n--------------------\nc) Sarangi et al., 2017\n--------------------\nd) Stallins et al., 2013",
+    "Answer": "c",
+    "Complexity": "BASE",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 173,
+    "Question": "Which of the following is a component involved in the nucleation process of highly oxidized organic molecules that is likely to be a multicomponent process?",
+    "Options": "a) Amines\n--------------------\nb) Ammonia\n--------------------\nc) H2SO4\n--------------------\nd) Organic molecules",
+    "Answer": "d",
+    "Complexity": "REASONING",
+    "Validation": true
+  },
+  {
+    "Unnamed: 0": 278,
+    "Question": "What are the two main types of drops produced when bubbles burst at the ocean surface?",
+    "Options": "a) Film drops and jet drops\n--------------------\nb) Sea-salt drops and organic drops\n--------------------\nc) Film drops and foam drops\n--------------------\nd) Whitecap drops and foam drops",
+    "Answer": "a",
+    "Complexity": "BASE",
+    "Validation": true
+  }
+]

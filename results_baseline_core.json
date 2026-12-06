@@ -1,0 +1,134 @@
+[
+  {
+    "task_id": "baseline_core_0",
+    "answer": "**IPCC\u202fAR6 (WG\u2011I, Chapter\u202f9) \u2013 likely 2100 sea\u2011level rise (relative to the 1995\u20112014 baseline)**  \n\n| SSP scenario | Likely range of global mean sea\u2011level rise by 2100* |\n|--------------|---------------------------------------------------|\n| **SSP1\u20112.6** | The smallest (lowest) likely range among the three pathways. |\n| **SSP2\u20114.5** | An intermediate likely range, larger than SSP1\u20112.6 but smaller than SSP5\u20118.5. |\n| **SSP5\u20118.5** | The largest (highest) likely range of the three pathways. |\n\n\\*The \u201clikely range\u201d in the AR6 is defined as the 17th\u201383rd percentile of the ensemble of projections that include only processes for which there is **medium confidence** (ice\u2011sheet processes, thermal expansion, glacier melt, etc.).  \n\n**Evidence**\n\n* Figure\u202f9.27 (p.\u202f93) shows the projected global\u2011mean sea\u2011level (GMSL) change for the three SSPs. The figure caption notes that the \u201clikely global mean sea level (GMSL) change for SSP scenarios resulting from processes in whose projection there is medium confidence\u201d is plotted, and the shaded bands illustrate the 17th\u201383rd percentile (the AR6 \u201clikely\u201d range). The bands are narrowest for SSP1\u20112.6, broader for SSP2\u20114.5, and widest for SSP5\u20118.5, indicating that SSP5\u20118.5 has the highest likely rise and SSP1\u20112.6 the lowest\u3010source: IPCC_AR6_WG1_Chapter9.pdf, page\u202f93\u3011.  \n\n* Figure\u202f9.25 (p.\u202f86) presents the same 2100 GMSL likely ranges (17th\u201383rd percentile) for each SSP, again showing that the SSP5\u20118.5 bar extends furthest upward, the SSP2\u20114.5 bar is intermediate, and the SSP1\u20112.6 bar is the shortest. The caption confirms that these bars represent the \u201clikely\u201d (17th\u201383rd percentile) projections for each pathway\u3010source: IPCC_AR6_WG1_Chapter9.pdf, page\u202f86\u3011.  \n\n**Comparison**\n\n- **SSP1\u20112.6 (low\u2011emissions pathway)** \u2013 produces the smallest likely sea\u2011level rise by 2100, reflecting the limited warming and reduced ice\u2011sheet and glacier contributions under this scenario.  \n- **SSP2\u20114.5 (intermediate\u2011emissions pathway)** \u2013 yields a moderate likely rise, positioned between the low\u2011 and high\u2011emissions pathways.  \n- **SSP5\u20118.5 (high\u2011emissions pathway)** \u2013 results in the greatest likely rise, reflecting stronger warming, larger thermal\u2011expansion, and larger contributions from ice\u2011sheet instability.\n\nThus, according to the IPCC\u202fAR6, the likely 2100 global mean sea\u2011level rise increases from SSP1\u20112.6\u202f\u2192\u202fSSP2\u20114.5\u202f\u2192\u202fSSP5\u20118.5, with SSP5\u20118.5 having the widest (highest) likely range and SSP1\u20112.6 the narrowest (lowest).",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 1008,
+    "correct": false
+  },
+  {
+    "task_id": "baseline_core_1",
+    "answer": "**2081\u20112100 global surface temperature increase (relative to the 1850\u20111900 baseline)**  \n\n| Emissions scenario | Best\u2011estimate warming (\u00b0C) | Very\u2011likely range (\u00b0C) |\n|--------------------|----------------------------|------------------------|\n| **SSP1\u20112.6** | **1.8\u202f\u00b0C** | **1.3\u202f\u00b0C\u202f\u2013\u202f2.4\u202f\u00b0C** |\n| **SSP2\u20114.5** | **2.7\u202f\u00b0C** | **2.1\u202f\u00b0C\u202f\u2013\u202f3.5\u202f\u00b0C** |\n| **SSP5\u20118.5** | **4.4\u202f\u00b0C** | **3.3\u202f\u00b0C\u202f\u2013\u202f5.7\u202f\u00b0C** |\n\n*These values are taken from Table\u202fSPM.1 of the IPCC AR6 Working Group\u202fI Summary for Policymakers, which lists the projected changes in global surface temperature for the long\u2011term period 2081\u20112100 under each illustrative emissions pathway.*\u3010source: IPCC_AR6_WG1_SPM.pdf, page\u202f18\u3011",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 689,
+    "correct": true
+  },
+  {
+    "task_id": "baseline_core_2",
+    "answer": "- **Warming in the most recent decade (2011\u20112020):** Global surface temperatures were **0.2\u202f\u00b0C to 1\u202f\u00b0C warmer** than the 1850\u20111900 baseline\u3010IPCC_AR6_WG1_SPM.pdf, p.\u202f12\u3011.  \n\n- **Atmospheric CO\u2082 in 2019:** The concentration of CO\u2082 in the atmosphere in 2019 was **higher than at any time in at least the past 2\u202fmillion years**\u3010IPCC_AR6_WG1_SPM.pdf, p.\u202f12\u3011.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 626,
+    "correct": false
+  },
+  {
+    "task_id": "baseline_core_3",
+    "answer": "**AR6 assessment of equilibrium climate sensitivity (ECS)**  \n\n| Quantity | AR6 value | How the value is derived in the report |\n|----------|-----------|----------------------------------------|\n| **Best estimate** | **\u2248\u202f2.8\u202f\u00b0C** | The report states that the best\u2011estimate ECS \u201ccorresponds to a feedback parameter of \u20131.3\u202fW\u202fm\u207b\u00b2\u202f\u00b0C\u207b\u00b9\u201d\u3010source: IPCC_AR6_WG1_Chapter7.pdf, p.\u202f84\u3011. Using the standard radiative forcing for a CO\u2082 doubling (\u2248\u202f3.7\u202fW\u202fm\u207b\u00b2), ECS\u202f=\u202f3.7\u202f/\u202f1.3\u202f\u2248\u202f2.85\u202f\u00b0C, which the IPCC rounds to **2.8\u202f\u00b0C**. |\n| **Likely range** | **2.5\u202f\u00b0C\u202f\u2013\u202f4.0\u202f\u00b0C** | Figure\u202f7.18 (summarising the ECS assessment) lists a \u201cLikely range or limit\u201d that the IPCC AR6 places at **2.5\u202f\u00b0C\u202f\u2013\u202f4.0\u202f\u00b0C**\u3010source: IPCC_AR6_WG1_Chapter7.pdf, p.\u202f84\u3011. This range reflects the combined evidence from process understanding, instrumental records, paleoclimate data, emergent constraints and CMIP6 model assessments. |\n\nThus, in the Sixth Assessment Report (AR6) the **best\u2011estimate equilibrium climate sensitivity is about 2.8\u202f\u00b0C**, and the **likely (90\u202f% confidence) range is 2.5\u202f\u00b0C to 4.0\u202f\u00b0C**.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 765,
+    "correct": true
+  },
+  {
+    "task_id": "baseline_core_4",
+    "answer": "The IPCC AR6 Working Group\u202fI assessment (Chapter\u202f5, p.\u202f106) gives the following \u201cremaining carbon budgets\u201d measured from the start of\u202f2020:\n\n| Target warming | Likelihood | Remaining carbon budget |\n|----------------|------------|------------------------|\n| 1.5\u202f\u00b0C | 50\u202f% | **\u2248\u202f500\u202fGt\u202fCO\u2082** |\n| 1.5\u202f\u00b0C | 67\u202f% | **\u2248\u202f400\u202fGt\u202fCO\u2082** |\n| 2\u202f\u00b0C   | 50\u202f% | **\u2248\u202f1\u202f150\u202fGt\u202fCO\u2082** |\n| 2\u202f\u00b0C   | 67\u202f% | **\u2248\u202f1\u202f350\u202fGt\u202fCO\u2082** |\n\nThese values are taken directly from the IPCC AR6 Chapter\u202f5 summary table (Figure\u202f1, \u201cRemaining carbon budget in line with keeping global warming to 1.5\u202f\u00b0C or 2\u202f\u00b0C\u201d)\u3010IPCC_AR6_WG1_Chapter5.pdf, p.\u202f106\u3011.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 608,
+    "correct": false
+  },
+  {
+    "task_id": "baseline_core_5",
+    "answer": "The IPCC assesses that the rise in global surface\u2011air temperature that can be attributed to human activities between the early\u201120th\u2011century baseline (1850\u20111900) and the most recent decade (2010\u20112019) is **about 0.8\u202f\u00b0C to 1.3\u202f\u00b0C**, with a **best\u2011estimate value of roughly 1.07\u202f\u00b0C**\u3010source: IPCC_AR6_WG1_Chapter5.pdf, p.\u202f81\u3011.  \n\nThis range reflects the likely (\u224866\u202f% probability) interval for the human\u2011induced component of warming over that period\u3010source: IPCC_AR6_WG1_SPM.pdf, p.\u202f11\u3011.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 625,
+    "correct": true
+  },
+  {
+    "task_id": "baseline_core_6",
+    "answer": "The AR6 assessment reports that global\u2011mean surface temperature (GMST) has risen by roughly **1.1\u202f\u00b0C** relative to the 1850\u20111900 baseline.  Specifically, the AR6 Working Group\u202fI Chapter\u202f2 table gives a warming of **1.09\u202f\u00b0C** (95\u202f% confidence interval\u202f0.95\u202f\u2013\u202f1.20\u202f\u00b0C) for the period **1850\u20111900 to 2011\u20112020**\u3010IPCC_AR6_WG1_Chapter2.pdf, p.\u202f34\u3011.  This is the AR6 GMST estimate that most directly corresponds to the 2001\u20112020 decade (the 2011\u20112020 sub\u2011period is the most recent ten\u2011year window reported).",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 637,
+    "correct": false
+  },
+  {
+    "task_id": "baseline_core_7",
+    "answer": "The documents you provided do not give the atmospheric mixing ratios for methane (CH\u2084) and nitrous oxide (N\u2082O) in the year\u202f2019.  \n\n- The excerpt from **IPCC\u202fAR6\u202fWG\u20111 Chapter\u202f5** discusses the relative contribution of CH\u2084 and N\u2082O to radiative forcing for the period 1960\u20112019, but it does not list the absolute 2019 concentrations.  \n- The excerpt from **IPCC\u202fAR6\u202fWG\u20111 Chapter\u202f2** reports the 2011 atmospheric levels (CH\u2084\u202f\u2248\u202f1803\u202fppb; N\u2082O\u202f\u2248\u202f324\u202fppb) but does not provide values for 2019.\n\nTherefore, based on the evidence supplied, the 2019 atmospheric concentrations of CH\u2084 and N\u2082O cannot be determined.  \n\n**Sources**  \n- IPCC\u202fAR6\u202fWG\u20111, Chapter\u202f5, p.\u202f41 \u2013 discusses contributions to radiative forcing for 1960\u20112019, but no 2019 mixing\u2011ratio values.  \n- IPCC\u202fAR6\u202fWG\u20111, Chapter\u202f2, p.\u202f12 \u2013 gives 2011 mixing ratios (CH\u2084\u202f=\u202f1803.2\u202fppb; N\u2082O\u202f=\u202f324.2\u202fppb) and does not include 2019 data.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 725,
+    "correct": false
+  },
+  {
+    "task_id": "baseline_core_8",
+    "answer": "The IPCC AR6 assessment states that by 2011 the atmospheric mixing ratio of CO\u2082 had risen **beyond the range recorded in ice\u2011core data for the previous\u202f\u2248\u202f800\u202fthousand years**, and that the **rate of increase in CO\u2082 (and the other major greenhouse gases) is unprecedented on centennial\u2011scale intervals for at least the past\u202f\u2248\u202f22\u202fthousand years**\u3010source: IPCC_AR6_WG1_Chapter2.pdf, p.12\u3011.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 609,
+    "correct": true
+  },
+  {
+    "task_id": "baseline_core_9",
+    "answer": "The CMIP6 ensemble projects that, for the high\u2011emissions pathway **SSP5\u20118.5**, global mean surface temperature in the near\u2011term period **2021\u202f\u2013\u202f2040** will be **about\u202f1.6\u202f\u00b0C warmer than the 1850\u20111900 pre\u2011industrial baseline**.  The very\u2011likely (5\u201195\u202f%) uncertainty range is **1.3\u202f\u00b0C to 1.9\u202f\u00b0C**\u3010source: IPCC_AR6_WG1_Chapter4.pdf, p.\u202f30\u3011.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 601,
+    "correct": false
+  },
+  {
+    "task_id": "baseline_core_10",
+    "answer": "The CMIP6 multi\u2011model mean for the mid\u2011term period **2041\u202f\u2013\u202f2060** relative to the pre\u2011industrial baseline (1850\u20111900) under **SSP2\u20114.5** is:\n\n- **Central estimate:** **\u2248\u202f2.0\u202f\u00b0C**\n- **Very\u2011likely range (5\u201195\u202f%):** **1.6\u202f\u00b0C\u202f\u2013\u202f2.5\u202f\u00b0C**\n\nThese values are taken from Table\u202f4.5 of the IPCC AR6 WG\u2011I Chapter\u202f4, which lists the 20\u2011year averaged global surface air temperature (GSAT) change for each scenario. For SSP2\u20114.5 the entry for the mid\u2011term (2041\u20112060) relative to 1850\u20111900 is \u201c2.0\u202f[1.6\u202fto\u202f2.5]\u202f\u00b0C\u201d\u3010IPCC_AR6_WG1_Chapter4.pdf, p.\u202f30\u3011.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 648,
+    "correct": false
+  },
+  {
+    "task_id": "baseline_core_11",
+    "answer": "The CMIP6 multi\u2011model average global surface\u2011air temperature increase for the period **2081\u202f\u2013\u202f2100 relative to the 1850\u202f\u2013\u202f1900 baseline under SSP3\u20117.0** is **about\u202f4.0\u202f\u00b0C** (5\u201195\u202f% range\u202f\u2248\u202f2.7\u202f\u2013\u202f5.7\u202f\u00b0C)\u3010source: IPCC_AR6_WG1_Chapter4.pdf, page\u202f20\u3011.",
+    "verdict": null,
+    "route": {
+      "mode": "rag"
+    },
+    "alerts": [],
+    "tokens": 590,
+    "correct": false
+  }
+]

@@ -1,0 +1,12 @@
+datasets
+pandas
+scikit-learn
+rank-bm25
+numpy
+sentence-transformers
+groq
+pypdf
+python-dotenv
+pymupdf
+openai
+streamlit

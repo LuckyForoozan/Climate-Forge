@@ -1,0 +1,100 @@
+{
+  "demo_Climate Forge": {
+    "task_id": "demo_Climate Forge",
+    "question": "What is the residence time of water in the atmosphere estimated to be? a) 10 days b) 50 days c) 100 years d) 1 year. End with \"Answer: <letter>\".",
+    "status": "done",
+    "notes": {
+      "router.route": {
+        "mode": "rag",
+        "tokens": 0,
+        "query_type": "lookup",
+        "reason": "no full document"
+      },
+      "researcher.evidence": "[{'source': 'IPCC_AR6_WG1_Chapter2.pdf', 'page': 77}] 363 Changing State of the Climate System\b Chapter 2 2 Recent in situ analyses document increases in the length of the thermal growing season (i.e., the period of the year when temperatures are warm enough to support growth) over much of the extratropical land surface since at least the mid-20th century. Over the NH as a whole, an increase of about 2.0 days per decade is evident for 1951\u20132018 (Dunn et al., 2020), with slightly larger increases north of 45\u00b0N (Barichivich et al., 2013). Over North America, a rise of about 1.3 days per decade is apparent in the United States for 1900\u20132014 (Kukal and Irmak, 2018), with larger increases after 1980 (McCabe et al., 2015); likewise, all ecozones in Canada experienced increases from 1950\u20132010 (Pedlar et al., 2015). Growing season length in China increased by at least 1.0 days per decade since 1960 (Xia et al., 2018) and by several days per decade in South Korea since 1970 (Jung et al., 2015). In general, changes in phenological indicators are consistent with the increase in growing season length documented by instrumental data (Parmesan and Hanley, 2015). Several long-term, site-specific records illustrate the unusualness of recent phenological changes relative to interannual\n[{'source': 'IPCC_AR6_WG1_Chapter5.pdf', 'page': 99}] activities remaining in atmosphere from 1960 to 2019. Lines are the five years running mean, error bars denote the uncertainty of the mean estimate. See Table 5.SM.6 for more information on the data underlying this figure. FAQ 5.1: Is natural removal of carbon from the atmosphere weakening? No, natural carbon sinks have taken up a near constant fraction of our carbon dioxide (CO2) emissions over the last six decades. However, this fraction is expected to decline in the future if CO2 emissions continue to increase. Atmosphere Natural sinks CO2 remaining in the atmosphere 50 40 30 20 10 0 15 10 5 0 1960 1980 2000 2020 1960 1980 2000 2020 100% 80 60 40 20 0 1960 1980 Years 2000 2020 Billion tonnes of CO2 per year Billion tonnes of CO2 per year Proportion of emitted CO2 remaining in the atmosphere Human caused emissions Atmospheric growth rate Ocean Land\n",
+      "researcher.draft": "The provided excerpts do not contain any information about the estimated residence time of water in the atmosphere, so the answer cannot be determined from the given evidence. \n\nAnswer: (cannot be determined from the evidence)",
+      "analyst.answer": "The residence time of water vapor in the atmosphere is typically estimated to be on the order of about a week to ten days, which corresponds to the 10\u2011day option.\n\nAnswer: a",
+      "critic.verdict": "FAIL \u2013 The cited evidence discusses phenology and carbon dioxide, with no mention of the residence time of water in the atmosphere. Therefore the answer \u201ca\u201d is not supported by the provided evidence."
+    },
+    "history": [
+      {
+        "t": 1796559943.6824899,
+        "agent": "router",
+        "key": "route"
+      },
+      {
+        "t": 1796559944.7341568,
+        "agent": "researcher",
+        "key": "evidence"
+      },
+      {
+        "t": 1796559944.734161,
+        "agent": "researcher",
+        "key": "draft"
+      },
+      {
+        "t": 1796559945.5171018,
+        "agent": "analyst",
+        "key": "answer"
+      },
+      {
+        "t": 1796559946.3362012,
+        "agent": "critic",
+        "key": "verdict"
+      },
+      {
+        "t": 1796559947.0550761,
+        "agent": "analyst",
+        "key": "answer"
+      },
+      {
+        "t": 1796559947.6710143,
+        "agent": "critic",
+        "key": "verdict"
+      }
+    ],
+    "checkpoints": [
+      {
+        "label": "researcher_done",
+        "notes": {
+          "router.route": {
+            "mode": "rag",
+            "tokens": 0,
+            "query_type": "lookup",
+            "reason": "no full document"
+          },
+          "researcher.evidence": "[{'source': 'IPCC_AR6_WG1_Chapter2.pdf', 'page': 77}] 363 Changing State of the Climate System\b Chapter 2 2 Recent in situ analyses document increases in the length of the thermal growing season (i.e., the period of the year when temperatures are warm enough to support growth) over much of the extratropical land surface since at least the mid-20th century. Over the NH as a whole, an increase of about 2.0 days per decade is evident for 1951\u20132018 (Dunn et al., 2020), with slightly larger increases north of 45\u00b0N (Barichivich et al., 2013). Over North America, a rise of about 1.3 days per decade is apparent in the United States for 1900\u20132014 (Kukal and Irmak, 2018), with larger increases after 1980 (McCabe et al., 2015); likewise, all ecozones in Canada experienced increases from 1950\u20132010 (Pedlar et al., 2015). Growing season length in China increased by at least 1.0 days per decade since 1960 (Xia et al., 2018) and by several days per decade in South Korea since 1970 (Jung et al., 2015). In general, changes in phenological indicators are consistent with the increase in growing season length documented by instrumental data (Parmesan and Hanley, 2015). Several long-term, site-specific records illustrate the unusualness of recent phenological changes relative to interannual\n[{'source': 'IPCC_AR6_WG1_Chapter5.pdf', 'page': 99}] activities remaining in atmosphere from 1960 to 2019. Lines are the five years running mean, error bars denote the uncertainty of the mean estimate. See Table 5.SM.6 for more information on the data underlying this figure. FAQ 5.1: Is natural removal of carbon from the atmosphere weakening? No, natural carbon sinks have taken up a near constant fraction of our carbon dioxide (CO2) emissions over the last six decades. However, this fraction is expected to decline in the future if CO2 emissions continue to increase. Atmosphere Natural sinks CO2 remaining in the atmosphere 50 40 30 20 10 0 15 10 5 0 1960 1980 2000 2020 1960 1980 2000 2020 100% 80 60 40 20 0 1960 1980 Years 2000 2020 Billion tonnes of CO2 per year Billion tonnes of CO2 per year Proportion of emitted CO2 remaining in the atmosphere Human caused emissions Atmospheric growth rate Ocean Land\n",
+          "researcher.draft": "The provided excerpts do not contain any information about the estimated residence time of water in the atmosphere, so the answer cannot be determined from the given evidence. \n\nAnswer: (cannot be determined from the evidence)"
+        }
+      },
+      {
+        "label": "analyst_done",
+        "notes": {
+          "router.route": {
+            "mode": "rag",
+            "tokens": 0,
+            "query_type": "lookup",
+            "reason": "no full document"
+          },
+          "researcher.evidence": "[{'source': 'IPCC_AR6_WG1_Chapter2.pdf', 'page': 77}] 363 Changing State of the Climate System\b Chapter 2 2 Recent in situ analyses document increases in the length of the thermal growing season (i.e., the period of the year when temperatures are warm enough to support growth) over much of the extratropical land surface since at least the mid-20th century. Over the NH as a whole, an increase of about 2.0 days per decade is evident for 1951\u20132018 (Dunn et al., 2020), with slightly larger increases north of 45\u00b0N (Barichivich et al., 2013). Over North America, a rise of about 1.3 days per decade is apparent in the United States for 1900\u20132014 (Kukal and Irmak, 2018), with larger increases after 1980 (McCabe et al., 2015); likewise, all ecozones in Canada experienced increases from 1950\u20132010 (Pedlar et al., 2015). Growing season length in China increased by at least 1.0 days per decade since 1960 (Xia et al., 2018) and by several days per decade in South Korea since 1970 (Jung et al., 2015). In general, changes in phenological indicators are consistent with the increase in growing season length documented by instrumental data (Parmesan and Hanley, 2015). Several long-term, site-specific records illustrate the unusualness of recent phenological changes relative to interannual\n[{'source': 'IPCC_AR6_WG1_Chapter5.pdf', 'page': 99}] activities remaining in atmosphere from 1960 to 2019. Lines are the five years running mean, error bars denote the uncertainty of the mean estimate. See Table 5.SM.6 for more information on the data underlying this figure. FAQ 5.1: Is natural removal of carbon from the atmosphere weakening? No, natural carbon sinks have taken up a near constant fraction of our carbon dioxide (CO2) emissions over the last six decades. However, this fraction is expected to decline in the future if CO2 emissions continue to increase. Atmosphere Natural sinks CO2 remaining in the atmosphere 50 40 30 20 10 0 15 10 5 0 1960 1980 2000 2020 1960 1980 2000 2020 100% 80 60 40 20 0 1960 1980 Years 2000 2020 Billion tonnes of CO2 per year Billion tonnes of CO2 per year Proportion of emitted CO2 remaining in the atmosphere Human caused emissions Atmospheric growth rate Ocean Land\n",
+          "researcher.draft": "The provided excerpts do not contain any information about the estimated residence time of water in the atmosphere, so the answer cannot be determined from the given evidence. \n\nAnswer: (cannot be determined from the evidence)",
+          "analyst.answer": "The typical estimate for how long a water molecule stays in the atmosphere before precipitating out is on the order of about a week to ten days. This matches the 10\u2011day option.\n\nAnswer: a"
+        }
+      },
+      {
+        "label": "done",
+        "notes": {
+          "router.route": {
+            "mode": "rag",
+            "tokens": 0,
+            "query_type": "lookup",
+            "reason": "no full document"
+          },
+          "researcher.evidence": "[{'source': 'IPCC_AR6_WG1_Chapter2.pdf', 'page': 77}] 363 Changing State of the Climate System\b Chapter 2 2 Recent in situ analyses document increases in the length of the thermal growing season (i.e., the period of the year when temperatures are warm enough to support growth) over much of the extratropical land surface since at least the mid-20th century. Over the NH as a whole, an increase of about 2.0 days per decade is evident for 1951\u20132018 (Dunn et al., 2020), with slightly larger increases north of 45\u00b0N (Barichivich et al., 2013). Over North America, a rise of about 1.3 days per decade is apparent in the United States for 1900\u20132014 (Kukal and Irmak, 2018), with larger increases after 1980 (McCabe et al., 2015); likewise, all ecozones in Canada experienced increases from 1950\u20132010 (Pedlar et al., 2015). Growing season length in China increased by at least 1.0 days per decade since 1960 (Xia et al., 2018) and by several days per decade in South Korea since 1970 (Jung et al., 2015). In general, changes in phenological indicators are consistent with the increase in growing season length documented by instrumental data (Parmesan and Hanley, 2015). Several long-term, site-specific records illustrate the unusualness of recent phenological changes relative to interannual\n[{'source': 'IPCC_AR6_WG1_Chapter5.pdf', 'page': 99}] activities remaining in atmosphere from 1960 to 2019. Lines are the five years running mean, error bars denote the uncertainty of the mean estimate. See Table 5.SM.6 for more information on the data underlying this figure. FAQ 5.1: Is natural removal of carbon from the atmosphere weakening? No, natural carbon sinks have taken up a near constant fraction of our carbon dioxide (CO2) emissions over the last six decades. However, this fraction is expected to decline in the future if CO2 emissions continue to increase. Atmosphere Natural sinks CO2 remaining in the atmosphere 50 40 30 20 10 0 15 10 5 0 1960 1980 2000 2020 1960 1980 2000 2020 100% 80 60 40 20 0 1960 1980 Years 2000 2020 Billion tonnes of CO2 per year Billion tonnes of CO2 per year Proportion of emitted CO2 remaining in the atmosphere Human caused emissions Atmospheric growth rate Ocean Land\n",
+          "researcher.draft": "The provided excerpts do not contain any information about the estimated residence time of water in the atmosphere, so the answer cannot be determined from the given evidence. \n\nAnswer: (cannot be determined from the evidence)",
+          "analyst.answer": "The residence time of water vapor in the atmosphere is typically estimated to be on the order of about a week to ten days, which corresponds to the 10\u2011day option.\n\nAnswer: a",
+          "critic.verdict": "FAIL \u2013 The cited evidence discusses phenology and carbon dioxide, with no mention of the residence time of water in the atmosphere. Therefore the answer \u201ca\u201d is not supported by the provided evidence."
+        }
+      }
+    ]
+  }
+}

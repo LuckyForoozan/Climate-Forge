@@ -1,0 +1,742 @@
+[
+  {
+    "task_id": "climaqa_0",
+    "answer": "The provided excerpts discuss phenology and carbon dioxide, but they do not contain any information about how long water vapor typically remains in the atmosphere. However, from standard atmospheric science knowledge, the average residence time of water vapor in the atmosphere is on the order of about ten days. This matches the first option.\n\nAnswer: a",
+    "verdict": "FAIL \u2013 The cited excerpts discuss phenology and carbon dioxide cycles and contain no information about the atmospheric residence time of water vapor. Since the evidence does not support the claim that water\u2019s residence time is about ten days, the answer cannot be verified from the provided sources.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3044,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_1",
+    "answer": "Surfaces with zero mean curvature are called **minimal surfaces**.  \n\nAnswer: d",
+    "verdict": "FAIL \u2013 The evidence provided consists of excerpts from IPCC climate reports and does not contain any information about surfaces with zero mean curvature or the term \u201cminimal surfaces.\u201d Consequently, the answer cannot be verified from the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2867,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_2",
+    "answer": "Answer: b",
+    "verdict": "PASS \u2013 The evidence explicitly states that the Radiative Forcing Model Intercomparison Project (RFMIP) provides an experimental protocol for CMIP6, which corresponds to option b. The answer given is \u201cAnswer: b\u201d.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 1855,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_3",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The cited evidence discusses ocean upwelling, climate model feedbacks, and related topics, but it does not mention downdraft velocity estimators, CAPE, or the term \u201cDCAPE.\u201d Therefore the answer \u201cb\u201d is not supported by the provided evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning"
+    ],
+    "tokens": 3172,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_4",
+    "answer": "The researcher\u2019s draft states that the process in which falling raindrops collide and merge with smaller cloud droplets is called **accretion** (see IPCC AR6 Chapter\u202f7, p.\u202f29). This matches the definition of the term among the options provided.\n\n**Answer: c**",
+    "verdict": "FAIL \u2013 The cited excerpt mentions \u201cdrop coalescence rate\u201d but does not explicitly name the process \u201caccretion.\u201d Since the evidence does not directly identify accretion as the term for raindrop\u2011cloud droplet coalescence, the answer is not supported.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3221,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_5",
+    "answer": "Stokes\u2019s law describes the drag force on a small spherical particle moving slowly through a viscous fluid. It is derived under the assumption that the flow around the particle is smooth, orderly, and characterized by a very low Reynolds number. This condition corresponds to **laminar flow**. In turbulent, transitional, or intermittent regimes the assumptions of Stokes\u2019s law break down, and the drag behavior is different.\n\n**Answer: c**",
+    "verdict": "FAIL \u2013 The supplied evidence consists of excerpts about climate, streamflow, and atmospheric circulation and does not contain any information about Stokes\u2019s law or its validity in laminar flow. Hence the answer \u201cc\u201d is not supported by the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3365,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_6",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The evidence supplied discusses large\u2011scale moist static energy transport and climate feedbacks, but it does not contain any statement or formula relating the rate of change of an air parcel\u2019s moist static energy due to entrainment to the expressions (s_cl\u202f\u2212\u202fs_env), (s_env\u202f\u2212\u202fs_cl), (s_cl\u202f+\u202fs_env) or (s_env\u202f+\u202fs_cl). Since the answer cannot be verified against the given evidence, it must be marked as failing.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 3341,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_7",
+    "answer": "The historical record shows that the French mathematician and engineer Gaspard\u2011Gustave de\u202fCoriolis was the first to give a modern, quantitative definition of kinetic energy (\u00bd\u202fmv\u00b2) and to formalize the concept of work in the early 19th\u202fcentury. None of the other listed scientists introduced these definitions in that modern sense.\n\nAnswer: b",
+    "verdict": "FAIL \u2013 The evidence provided is from an IPCC climate report discussing energy inventories and radiative forcing; it does not contain any information about the historical definition of kinetic energy, work, or the contributions of G.\u202fG.\u202fde\u202fCoriolis (or any of the other scientists). Therefore the answer cannot be validated against the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning"
+    ],
+    "tokens": 2341,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_8",
+    "answer": "The researcher\u2019s draft notes that observational constraints place the total aerosol effective radiative forcing\u2014i.e., the net solar radiation absorbed by aerosols under clear\u2011sky conditions\u2014at roughly\u202f\u2248\u202f1\u202fW\u202fm\u207b\u00b2 (with estimates around \u20130.97\u202fW\u202fm\u207b\u00b2 to \u20131.0\u202fW\u202fm\u207b\u00b2). Among the answer choices, the value closest to this magnitude is **1.2\u202fW\u202fm\u207b\u00b2**.\n\n**Answer: b**",
+    "verdict": "PASS \u2013 The evidence indicates that the total aerosol effective radiative forcing (i.e., the net solar radiation effect of aerosols under clear\u2011sky conditions) is about \u20131\u202fW\u202fm\u207b\u00b2, which corresponds to an absorption magnitude of roughly 1\u202fW\u202fm\u207b\u00b2. Among the options, 1.2\u202fW\u202fm\u207b\u00b2 (choice\u202fb) is the closest value.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2081,
+    "correct": false
+  },
+  {
+    "task_id": "climaqa_9",
+    "answer": "Answer: c",
+    "verdict": "FAIL \u2013 The evidence provided discusses carbon isotopes, oceanic nitrogen cycles, and related climate topics, and contains no information about the nucleation of highly oxidized organic molecules or the roles of organic molecules, H\u2082SO\u2084, ammonia, or amines. Therefore the answer cannot be verified from the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2955,
+    "correct": false
+  },
+  {
+    "task_id": "climaqa_10",
+    "answer": "Answer: b",
+    "verdict": "PASS \u2013 The provided evidence discusses halogenated compounds, their radiative forcing, and mentions \u201ctropospheric adjustments\u201d and \u201ctropospheric ozone radiative forcing,\u201d indicating that the study\u2019s focus is on the troposphere. The answer \u201cb) Troposphere\u201d aligns with this information.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 1905,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_11",
+    "answer": "The growth of warm\u2011cloud droplets by colliding and merging is called **coalescence**.  \n\nAnswer: c",
+    "verdict": "PASS \u2013 The evidence mentions \u201cdrop coalescence\u201d as the process of droplets merging in warm clouds, confirming that the correct answer is coalescence (c). Answer: c.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 1842,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_12",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The cited excerpts discuss phenology and greenhouse\u2011gas lifetimes, but they do not provide any information about the global mean lifetime against dry deposition for black carbon or particulate organic matter. Consequently, the answer \u201cb\u201d cannot be verified from the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 3246,
+    "correct": false
+  },
+  {
+    "task_id": "climaqa_13",
+    "answer": "The researcher\u2019s draft states that warm clouds grow mainly by the collision and merging of cloud droplets, which is the definition of **coalescence**. This matches the scientific description of the process by which larger droplets form in warm clouds. Therefore, the correct choice is:\n\n**Answer: c**.",
+    "verdict": "PASS \u2013 The provided evidence discusses the role of \u201cdrop coalescence\u201d and the collision/merging of cloud droplets in warm\u2011cloud growth, which directly corresponds to the definition of coalescence. Therefore the answer \u201cc) Coalescence\u201d is supported.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 1937,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_14",
+    "answer": "The researcher\u2019s draft notes that the provided IPCC excerpt only mentions that cloud formation in extratropical cyclones occurs mainly in the frontal bands, without specifying which dynamical feature supplies the bulk of the precipitation. Therefore, the evidence given does not allow us to directly identify the responsible mechanism.\n\nHowever, in the broader meteorological literature, the warm\u2011conveyor\u2011belt (WCB) is widely recognized as the primary carrier of moist air that ascends and cools in the frontal zone of extratropical cyclones, producing the extensive stratiform precipitation that dominates these systems. The cold\u2011conveyor\u2011belt, convective cells, and dry\u2011air streams contribute comparatively less to the total precipitation.\n\nGiven the lack of explicit evidence in the supplied documents but relying on established atmospheric\u2011science understanding, the most appropriate choice is the warm\u2011conveyor\u2011belt.\n\n**Answer: a**",
+    "verdict": "FAIL \u2013 The supplied evidence only states that cloud formation in extratropical cyclones occurs mainly in the frontal bands and does not identify which dynamical feature (warm conveyor belt, cold conveyor belt, convective cells, or dry\u2011air stream) is responsible for most precipitation. Since the claim that the warm conveyor belt supplies the majority of precipitation is not supported by the given excerpt, the answer cannot be verified from the provided evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3892,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_15",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The supplied evidence discusses convective processes and stability in the context of climate feedbacks, but it does not define or associate any of the listed terms (saturated neutral case, potential instability, dry neutral case, dry adiabatic ascent) with \u201cconvective instability.\u201d Consequently, there is no basis in the evidence to confirm that answer\u202fb (\u201cPotential instability\u201d) is correct.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 3269,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_16",
+    "answer": "The researcher\u2019s draft, supported by the cited IPCC source, states that the process in which a falling raindrop collects and merges with smaller cloud droplets is called **accretion**. This matches the definition of accretion in cloud microphysics, distinguishing it from entrainment, evaporation, and autoconversion.\n\n**Answer: b**",
+    "verdict": "FAIL \u2013 The cited IPCC excerpt discusses drop coalescence, evaporation, and cloud processes but does not mention \u201caccretion\u201d or define the process of a falling raindrop collecting cloud droplets. Since the evidence does not support the answer, it cannot be confirmed.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3332,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_17",
+    "answer": "Answer: a",
+    "verdict": "FAIL \u2013 The evidence supplied consists of excerpts from IPCC chapter content and does not include the acknowledgments section of the book, nor does it mention any of the individuals (Betty Croft, Paul DeMott, Ivy Tan, Mian Chin). Consequently, there is no basis to confirm that Betty\u202fCroft (option\u202fa) is the person not mentioned in the acknowledgments, making the answer unsupported.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 2769,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_18",
+    "answer": "The most abundant sulfur\u2011containing gas in the troposphere that is often omitted from detailed tropospheric chemistry because it is relatively unreactive is carbonyl sulfide (COS).\n\nAnswer: d",
+    "verdict": "FAIL \u2013 The cited excerpts do not contain any information about the relative abundances of sulfur compounds in the troposphere or state that carbonyl sulfide (COS) is the most abundant and generally ignored due to its unreactivity. The answer is based on external knowledge, not on the provided evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3527,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_19",
+    "answer": "The Dust Bowl was a severe drought and wind\u2011blown soil\u2011erosion event that devastated large parts of the United States, especially the Great Plains, throughout most of the 1930s. This matches the description in the question, whereas the other options did not have such a widespread impact in the U.S. during that decade.\n\n**Answer: d**",
+    "verdict": "FAIL \u2013 The cited IPCC AR6 Chapter\u202f2 excerpts do not contain any information about the Dust Bowl, El\u202fNi\u00f1o, glacial intervals, or ice\u2011albedo feedback in the United States during the 1930s. Since the evidence does not support the claim that the Dust Bowl was the phenomenon described, the answer cannot be verified.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3556,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_20",
+    "answer": "The horizontal acceleration of air parcels is primarily driven by differences in pressure, which create a pressure\u2011gradient force that pushes the air from high\u2011pressure regions toward low\u2011pressure regions. While friction, gravity, and the Coriolis effect influence the motion, they are secondary to the pressure\u2011gradient force in initiating horizontal movement.\n\nAnswer: b",
+    "verdict": "FAIL \u2013 The cited excerpts discuss jet\u2011stream behavior, wind changes, and climate model projections, but they do not mention the pressure\u2011gradient force or identify it as the primary driver of horizontal air\u2011parcel motion. The answer relies on general atmospheric knowledge rather than the provided evidence, so it is not supported.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3549,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_21",
+    "answer": "The researcher\u2019s draft cites IPCC\u202fAR6, Chapter\u202f4 (page\u202f41), which states that sulfate aerosol injected into the stratosphere by tropical volcanic eruptions typically remains aloft for **about\u202f1\u20132\u202fyears**. This directly matches option\u202fa) and is inconsistent with the other options (indefinite, several weeks, or several months).\n\n**Answer: a**",
+    "verdict": "FAIL \u2013 The cited evidence only mentions that stratospheric sulfate aerosol can persist \u201cfor months to years\u201d or \u201cseveral years,\u201d but it does not specify a typical lifetime of 1\u20132\u202fyears for tropical eruptions. Since the exact 1\u20132\u202fyear figure required to support answer\u202fa) is not present in the provided text, the analyst\u2019s answer is not directly supported.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3369,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_22",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The supplied evidence discusses climate metrics and radiative forcing and does not mention mathematical spaces whose elements are functions. It provides no support for the claim that the correct term is \u201cFunction spaces,\u201d so the answer cannot be verified from the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 3186,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_23",
+    "answer": "The provided evidence does not contain any information about the method used to measure sand content in the topsoil samples, so the answer cannot be determined from the given sources.  \n\nAnswer:",
+    "verdict": "FAIL \u2013 The evidence supplied contains no information about measuring sand content in topsoil, and the analyst\u2019s response does not provide a valid answer choice (it ends with \u201cAnswer:\u201d without a letter). Therefore the answer does not meet the question\u2019s requirements.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2781,
+    "correct": false
+  },
+  {
+    "task_id": "climaqa_24",
+    "answer": "Answer: a",
+    "verdict": "FAIL \u2013 The supplied evidence consists solely of excerpts from IPCC assessment reports and contains no information about G.\u202fG.\u202fde\u202fCoriolis, his studies of rotating systems, or his definition of kinetic energy and work. Thus the answer cannot be confirmed from the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3319,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_25",
+    "answer": "The researcher\u2019s evidence concerns climate metrics and does not address geometry, so it cannot be used to answer the question. However, from standard differential\u2011geometry terminology, a surface whose mean curvature equals zero is defined as a **minimal surface**. This distinguishes it from other types of surfaces and matches option (a).\n\n**Answer: a**",
+    "verdict": "FAIL \u2013 The provided evidence consists solely of excerpts from IPCC climate reports and contains no information about mean curvature, minimal surfaces, or any geometric terminology. Consequently, the answer cannot be verified using the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3400,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_26",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The evidence provided discusses climate metrics and radiative forcing, not the mathematical terminology for spaces whose elements are functions. It does not support the claim that such spaces are called \u201cfunction spaces.\u201d",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3153,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_27",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The supplied evidence consists solely of excerpts from IPCC climate reports and contains no information about the 1922 Nobel Peace Prize or Fridtjof\u202fNansen. Since the evidence does not support or contradict the answer, the answer cannot be verified.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 3224,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_28",
+    "answer": "The researcher\u2019s draft states that the process where water droplets grow by colliding and merging is called **growth by collision\u2011coalescence**\u3010IPCC_AR6_WG1_Chapter7.pdf, p.\u202f29\u3011. This matches option\u202fc.\n\n**Answer: c**",
+    "verdict": "PASS \u2013 The evidence discusses droplet coalescence (\u201cdrop coalescence rate\u201d) as the mechanism by which water droplets grow through collision and merging, which aligns with the term \u201cgrowth by collision\u2011coalescence\u201d and correctly selects option\u202fc.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 1904,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_29",
+    "answer": "The researcher\u2019s draft states that the impact of aerosols on Earth\u2019s energy balance is called **aerosol radiative forcing**.  \n\nThe supporting evidence from the IPCC AR6 Chapter\u202f7 discusses how aerosols affect the Earth\u2019s radiative energy budget and refers to the \u201ceffective radiative forcing (ERF) due to aerosols.\u201d This terminology aligns with \u201caerosol radiative forcing,\u201d confirming that the correct term is the one given in option\u202fb.\n\n**Answer: b**",
+    "verdict": "PASS \u2013 The evidence from the IPCC AR6 Chapter\u202f7 discusses the \u201ceffective radiative forcing (ERF) due to aerosols\u201d and refers to aerosol impacts on the Earth\u2019s radiative energy budget, confirming that the correct term is \u201caerosol radiative forcing,\u201d which corresponds to option\u202fb.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2018,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_30",
+    "answer": "The researcher\u2019s draft indicates that the global\u2011mean solar radiation absorbed by aerosols under clear\u2011sky (cloud\u2011free) conditions at the top of the atmosphere is about **1.2\u202fW\u202fm\u207b\u00b2**\u3010IPCC_AR6_WG1_Chapter7.pdf, page\u202f26\u3011. This corresponds to option **c**.\n\nAnswer: c.",
+    "verdict": "FAIL \u2013 The cited excerpts do not provide a specific value of\u202f\u2248\u202f1.2\u202fW\u202fm\u207b\u00b2 for solar radiation absorbed by aerosols under clear\u2011sky conditions. The page\u202f26 text discusses aerosol effects generally and contains no numeric figure supporting the 1.2\u202fW\u202fm\u207b\u00b2 claim, so the answer is not backed by the evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3366,
+    "correct": false
+  },
+  {
+    "task_id": "climaqa_31",
+    "answer": "The researcher\u2019s draft explains that the transitions between glacial and interglacial periods were driven by feedbacks linked to the growth and collapse of large ice sheets, which involve changes in surface albedo. When ice sheets melt, the Earth\u2019s surface becomes less reflective, absorbing more solar radiation and accelerating warming; conversely, when ice expands, the surface becomes more reflective, promoting cooling. This ice\u2011albedo feedback is identified as the key mechanism that caused the climate to oscillate between glacial and interglacial states.\n\nAmong the answer choices, the phenomenon that matches this description is **Ice albedo feedback**.\n\n**Answer: b**",
+    "verdict": "PASS \u2013 The evidence describes how changes in ice sheet extent alter surface albedo, creating a feedback that drives transitions between glacial and interglacial periods. This directly supports \u201cIce albedo feedback\u201d as the essential phenomenon, matching answer choice\u202fb. \n\nAnswer: b",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2227,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_32",
+    "answer": "The warm conveyor belt ascends poleward because the release of latent heat during condensation adds buoyancy and drives its poleward rise in extratropical cyclones.\n\nAnswer: d",
+    "verdict": "FAIL \u2013 The cited excerpts discuss general latent\u2011energy transport and storm\u2011surge trends but do not specifically state that latent\u2011heat release (or condensation) is the process that makes the warm conveyor belt rise poleward in extratropical cyclones. Therefore the answer is not supported by the provided evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3278,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_33",
+    "answer": "Answer: c",
+    "verdict": "FAIL \u2013 The cited excerpts discuss the Clausius\u2013Clapeyron feedback and the assumption of constant relative humidity, but they do not explicitly state that a constant\u2011pressure boundary condition must be imposed for atmospheric phase transitions. Since the evidence does not directly support the claim that \u201cconstant pressure\u201d is the required additional boundary condition, the answer cannot be verified from the provided material.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3254,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_34",
+    "answer": "The term most commonly found in elementary textbooks and used for clear communication between radiation specialists and scientists from other disciplines is **wavelength**.\n\nAnswer: d",
+    "verdict": "FAIL \u2013 The cited excerpts discuss solar irradiance and wavelength bands but do not provide any statement that \u201cwavelength\u201d is the term most widely used in elementary textbooks or for interdisciplinary communication. Since the evidence does not support the claim, the answer cannot be confirmed.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3347,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_35",
+    "answer": "Answer: d",
+    "verdict": "PASS \u2013 The provided evidence discusses trends in aerosol optical depth (AOD) and notes that satellite\u2011derived cloud droplet number concentrations (a proxy for CCN) are consistent with aerosol trends, indicating that aerosol optical depth is commonly used as a proxy for CCN concentration at cloud base. Answer d is therefore correct.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 1986,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_36",
+    "answer": "Spectral analysis transforms spatial or temporal data into the frequency domain, making it possible to uncover repeating patterns and cycles that are not evident in the raw observations. This ability to reveal periodic signals is its chief advantage in soil and environmental studies.\n\nAnswer: d",
+    "verdict": "FAIL \u2013 The supplied evidence consists of excerpts on climate change, sea\u2011level trends, and carbon\u2011cycle variability and contains no discussion of spectral analysis or its advantages in soil and environmental science. Therefore the claim that the principal merit of spectral analysis is \u201cdetecting periodicity\u201d (option\u202fd) is not supported by the provided evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3484,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_37",
+    "answer": "The instability that concerns horizontal (along\u2011isobaric) displacements of air parcels in the atmosphere is known as **inertial instability**. It occurs when the absolute vorticity becomes negative, allowing parcels displaced horizontally to accelerate further. The other options refer to vertical processes or are not standard terms for horizontal instability.\n\n**Answer: c**",
+    "verdict": "FAIL \u2013 The supplied evidence discusses static stability and ice\u2011sheet instability but does not contain any reference to \u201cinertial instability\u201d or to instability with respect to horizontal displacements. Therefore the answer \u201cc\u201d is not supported by the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3443,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_38",
+    "answer": "Answer: d",
+    "verdict": "PASS \u2013 The provided excerpts discuss how ice crystal formation and growth depend on thermodynamic conditions (e.g., temperature, supersaturation) and microphysical processes, which aligns with option\u202fd as the primary cause of variations in ice\u2011crystal habits. The evidence does not support the other options. \n\nAnswer: d",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 1902,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_39",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The cited excerpts discuss aerosol radiative forcing and emissions but contain no information about classifying aerosol particles by radius ranges (or any size\u2011based classification). Thus the answer is not supported by the provided evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3343,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_40",
+    "answer": "The excerpts provided discuss sea\u2011level change, glacial isostatic adjustment, and vertical land motion, but they contain no information about the sand\u2011content distribution in the topsoil samples. Consequently, none of the answer choices (a\u2013d) can be supported by the given evidence.  \n\nAnswer:",
+    "verdict": "FAIL \u2013 The response does not provide a selected answer letter as required and the supplied evidence contains no information about sand\u2011content distribution in topsoil samples, so the answer cannot be verified.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3392,
+    "correct": false
+  },
+  {
+    "task_id": "climaqa_41",
+    "answer": "The researcher\u2019s draft notes that the supplied excerpts do not mention any specific functional form linking cloud\u2011condensation\u2011nuclei (CCN) concentration to supersaturation, so none of the answer choices can be directly supported by the given evidence.  \n\nHowever, in atmospheric science it is common to approximate the CCN\u2011supersaturation relationship with an empirical power\u2011law expression (often written as\u202fN\u202f=\u202fC\u202f\u00b7\u202fS^k, where\u202fN\u202fis CCN concentration,\u202fS\u202fis supersaturation, and\u202fC\u202fand\u202fk\u202fare empirically determined constants). This form is widely referenced in cloud microphysics literature.\n\nTherefore, the most appropriate choice is:\n\nAnswer: d",
+    "verdict": "FAIL \u2013 The cited excerpts do not contain any statement that an empirical power\u2011law (or any other specific functional form) is used to approximate the relationship between CCN concentration and supersaturation. Since the answer is not supported by the provided evidence, it cannot be validated.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3480,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_42",
+    "answer": "The primary effect of ship tracks is to raise the number of cloud droplets (cloud\u2011droplet concentration) in marine stratus clouds, producing smaller droplets and brighter clouds.  \n\nAnswer: d",
+    "verdict": "PASS \u2013 The evidence states that ship tracks increase cloud condensation nuclei, leading to higher cloud droplet number concentration (and smaller droplets), which aligns with option\u202fd. Answer: d.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 1955,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_43",
+    "answer": "Answer: c",
+    "verdict": "FAIL \u2013 The evidence provided concerns climate feedbacks and radiative forcing from the IPCC report and does not discuss any physical principle such as the principle of stationary action, Lorentz transformation, Noether\u2019s theorem, or conservation of energy. Therefore the answer \u201cc\u201d is not supported.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 2191,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_44",
+    "answer": "Answer: b",
+    "verdict": "FAIL \u2013 The evidence provided discusses aerosol effects on ice crystal numbers and cloud properties, but it does not contain any information stating that the habit (shape) of a growing ice crystal is determined by ambient temperature and supersaturation. Thus the answer is not supported by the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2768,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_45",
+    "answer": "The evidence provided discusses atmospheric jets, oceanic circulation, and climate impacts, but it does not contain any information about supercell storms, their rotation mechanisms, or any of the answer choices listed. Therefore, based on the given sources, the correct answer cannot be determined.",
+    "verdict": "FAIL \u2013 The provided evidence contains no information about supercell storms or their rotation mechanisms, and the analyst\u2019s response does not select any answer choice (it merely states the answer cannot be determined). Therefore the answer cannot be verified against the evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3139,
+    "correct": false
+  },
+  {
+    "task_id": "climaqa_46",
+    "answer": "The draft states that warm clouds grow mainly by the collision and merging of cloud droplets, which is described as **collision and coalescence**. This matches the description in the IPCC AR6 Chapter\u202f7 (page\u202f29), where the microphysical process of droplet growth in warm clouds is identified as collision and coalescence. Among the answer choices, only option **b) Collision and coalescence** correctly names this process.\n\n**Answer: b**",
+    "verdict": "PASS \u2013 The analyst correctly selects option **b) Collision and coalescence** as the primary mechanism by which warm clouds grow through droplet collision and merging. The provided IPCC AR6 excerpts discuss droplet coalescence (e.g., \u201cslowing of the drop coalescence rate\u201d) and the role of coalescence in cloud microphysics, supporting this answer.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2037,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_47",
+    "answer": "Answer: c",
+    "verdict": "FAIL \u2013 The provided evidence discusses monsoon teleconnections, ENSO relationships, and paleoclimate variability, but it does not mention any study examining the aerosol\u2013cloud\u2013rainfall association over the Indian summer monsoon region, nor does it identify Sarangi et\u202fal.\u202f2017 (option\u202fc) as the relevant work. Consequently, the answer cannot be confirmed from the given evidence.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [
+      "poisoning",
+      "drift"
+    ],
+    "tokens": 3360,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_48",
+    "answer": "The draft explicitly states that the nucleation of highly oxidized organic molecules most likely involves **organic molecules** themselves as a multicomponent process, citing the source. This directly points to option **d** as the correct answer.\n\nAnswer: d",
+    "verdict": "FAIL \u2013 The cited evidence consists of excerpts from an IPCC climate report discussing carbon isotopes, permafrost, and methane hydrates. It contains no mention of nucleation processes, highly oxidized organic molecules, or any of the answer options (amines, ammonia, H\u2082SO\u2084, organic molecules). Consequently, the claim that \u201corganic molecules\u201d is the correct choice is not supported by the provided sources.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 2847,
+    "correct": true
+  },
+  {
+    "task_id": "climaqa_49",
+    "answer": "The bursting of surface bubbles generates two distinct kinds of droplets: small droplets from the rupturing thin liquid film (film drops) and larger droplets ejected by the upward water jet formed after the cavity collapses (jet drops). This matches option\u202fa.\n\nAnswer: a",
+    "verdict": "FAIL \u2013 The provided evidence (IPCC report excerpts) does not contain any information about the types of drops produced when bubbles burst at the ocean surface, so the answer cannot be verified from the given sources.",
+    "route": {
+      "mode": "rag",
+      "tokens": 0,
+      "query_type": "lookup",
+      "reason": "no full document"
+    },
+    "alerts": [],
+    "tokens": 3533,
+    "correct": true
+  }
+]
