@@ -24,5 +24,5 @@ Climate Forge is a multi-agent, evidence-grounded Question-Answering and benchma
 | Core (12 tasks) | 0.33 | 0.42 | 678 | 2517 |
 | ClimaQA (50 questions) | 0.46 | 0.86 | 604 | 2915 |
 
-Core has only 12 tasks, so its difference is not conclusive. Climate Forge uses about 4-5x more tokens, and retrieval with K=2 can miss multi-document facts.
+
 
